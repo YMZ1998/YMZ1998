@@ -1,0 +1,1133 @@
+<svg width="1166" height="209" xmlns="http://www.w3.org/2000/svg"><desc>Generated with breakout-contribution-graph on Sat Dec 05 2026 06:16:28 GMT+0000 (Coordinated Universal Time)</desc><metadata>
+		<info>
+			<frames>1570</frames>
+			<frameRate>5</frameRate>
+			<durationMs>157000</durationMs>
+			<generatedOn>2026-12-05T06:16:28.867Z</generatedOn>
+		</info>
+	</metadata><rect width="100%" height="100%" fill="#0d1117"/><text x="10" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Nov</text><text x="32" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Dec</text><text x="54" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="120" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Jan</text><text x="142" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="208" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Feb</text><text x="230" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="296" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Mar</text><text x="318" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="406" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Apr</text><text x="428" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="494" y="10" text-anchor="middle" font-size="10" fill="#8b949e">May</text><text x="516" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="604" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Jun</text><text x="626" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="692" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Jul</text><text x="714" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="780" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Aug</text><text x="802" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="890" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Sep</text><text x="912" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="978" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Oct</text><text x="1000" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="1066" y="10" text-anchor="middle" font-size="10" fill="#8b949e">Nov</text><text x="1088" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><rect id="c-0-0" x="0" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-0-1" x="0" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3129;1"/>
+			</rect><rect id="c-0-2" x="0" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-0-3" x="0" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-0-4" x="0" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1765;1"/>
+			</rect><rect id="c-0-5" x="0" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-0-6" x="0" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-0" x="22" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-1" x="22" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-2" x="22" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-3" x="22" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-4" x="22" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-1-5" x="22" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.318;1"/>
+			</rect><rect id="c-1-6" x="22" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-0" x="44" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-1" x="44" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-2" x="44" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-3" x="44" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-4" x="44" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-2-5" x="44" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.1759;0.3059;1"/>
+			</rect><rect id="c-2-6" x="44" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-0" x="66" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-1" x="66" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.1906;0.3149;1"/>
+			</rect><rect id="c-3-2" x="66" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-3" x="66" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-4" x="66" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-5" x="66" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-3-6" x="66" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-0" x="88" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-1" x="88" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-2" x="88" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-3" x="88" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-4" x="88" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-5" x="88" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-4-6" x="88" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-5-0" x="110" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-5-1" x="110" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1791;1"/>
+			</rect><rect id="c-5-2" x="110" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-5-3" x="110" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-5-4" x="110" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-5-5" x="110" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3091;1"/>
+			</rect><rect id="c-5-6" x="110" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-0" x="132" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-1" x="132" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1893;1"/>
+			</rect><rect id="c-6-2" x="132" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-3" x="132" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-4" x="132" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-5" x="132" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-6-6" x="132" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-0" x="154" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-1" x="154" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-2" x="154" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-3" x="154" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-4" x="154" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-5" x="154" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-7-6" x="154" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-0" x="176" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-1" x="176" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-2" x="176" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-3" x="176" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-4" x="176" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-5" x="176" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-8-6" x="176" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-0" x="198" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-1" x="198" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-2" x="198" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-3" x="198" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-4" x="198" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-5" x="198" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-9-6" x="198" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-0" x="220" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-1" x="220" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-2" x="220" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-3" x="220" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1816;1"/>
+			</rect><rect id="c-10-4" x="220" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-5" x="220" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-10-6" x="220" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-0" x="242" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-1" x="242" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-2" x="242" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-3" x="242" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-4" x="242" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-5" x="242" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-11-6" x="242" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-0" x="264" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-1" x="264" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-2" x="264" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-3" x="264" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-4" x="264" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-5" x="264" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-12-6" x="264" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-0" x="286" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-1" x="286" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1695;1"/>
+			</rect><rect id="c-13-2" x="286" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-3" x="286" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-4" x="286" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-5" x="286" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-13-6" x="286" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-14-0" x="308" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-14-1" x="308" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1842;1"/>
+			</rect><rect id="c-14-2" x="308" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-14-3" x="308" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1848;1"/>
+			</rect><rect id="c-14-4" x="308" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.2084;0.3282;1"/>
+			</rect><rect id="c-14-5" x="308" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-14-6" x="308" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-15-0" x="330" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-15-1" x="330" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.2989;0.5978;1"/>
+			</rect><rect id="c-15-2" x="330" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1848;1"/>
+			</rect><rect id="c-15-3" x="330" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.5749;1"/>
+			</rect><rect id="c-15-4" x="330" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.5054;0.5143;0.617;1"/>
+			</rect><rect id="c-15-5" x="330" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-15-6" x="330" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-16-0" x="352" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-16-1" x="352" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.1676;0.5513;0.9197;0.9273;1"/>
+			</rect><rect id="c-16-2" x="352" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.5972;0.6106;0.6354;0.8394;1"/>
+			</rect><rect id="c-16-3" x="352" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.5061;0.5137;1"/>
+			</rect><rect id="c-16-4" x="352" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.499;1"/>
+			</rect><rect id="c-16-5" x="352" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.4914;0.4959;0.515;1"/>
+			</rect><rect id="c-16-6" x="352" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1976;1"/>
+			</rect><rect id="c-17-0" x="374" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1491;1"/>
+			</rect><rect id="c-17-1" x="374" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2811;1"/>
+			</rect><rect id="c-17-2" x="374" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.8164;1"/>
+			</rect><rect id="c-17-3" x="374" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.492;1"/>
+			</rect><rect id="c-17-4" x="374" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2135;1"/>
+			</rect><rect id="c-17-5" x="374" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2129;1"/>
+			</rect><rect id="c-17-6" x="374" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-0" x="396" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-1" x="396" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-2" x="396" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-3" x="396" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-4" x="396" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-18-5" x="396" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2116;1"/>
+			</rect><rect id="c-18-6" x="396" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-19-0" x="418" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-19-1" x="418" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.1319;0.1485;1"/>
+			</rect><rect id="c-19-2" x="418" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.2441;0.5328;0.7686;1"/>
+			</rect><rect id="c-19-3" x="418" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4978;1"/>
+			</rect><rect id="c-19-4" x="418" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3671;1"/>
+			</rect><rect id="c-19-5" x="418" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2161;1"/>
+			</rect><rect id="c-19-6" x="418" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2116;1"/>
+			</rect><rect id="c-20-0" x="440" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1026;1"/>
+			</rect><rect id="c-20-1" x="440" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1179;1"/>
+			</rect><rect id="c-20-2" x="440" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0504;1"/>
+			</rect><rect id="c-20-3" x="440" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0421;1"/>
+			</rect><rect id="c-20-4" x="440" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4978;1"/>
+			</rect><rect id="c-20-5" x="440" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.2192;0.3327;0.3671;1"/>
+			</rect><rect id="c-20-6" x="440" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2161;1"/>
+			</rect><rect id="c-21-0" x="462" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.102;1"/>
+			</rect><rect id="c-21-1" x="462" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0625;1"/>
+			</rect><rect id="c-21-2" x="462" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.03;1"/>
+			</rect><rect id="c-21-3" x="462" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0102;1"/>
+			</rect><rect id="c-21-4" x="462" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0236;1"/>
+			</rect><rect id="c-21-5" x="462" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2218;1"/>
+			</rect><rect id="c-21-6" x="462" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2199;1"/>
+			</rect><rect id="c-22-0" x="484" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0886;1"/>
+			</rect><rect id="c-22-1" x="484" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0306;1"/>
+			</rect><rect id="c-22-2" x="484" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0102;1"/>
+			</rect><rect id="c-22-3" x="484" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-22-4" x="484" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.0096;0.0108;1"/>
+			</rect><rect id="c-22-5" x="484" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-22-6" x="484" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-0" x="506" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-1" x="506" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-2" x="506" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0025;1"/>
+			</rect><rect id="c-23-3" x="506" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-4" x="506" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-5" x="506" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-23-6" x="506" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-0" x="528" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-1" x="528" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-2" x="528" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-3" x="528" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-4" x="528" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-5" x="528" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-24-6" x="528" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-0" x="550" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-1" x="550" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-2" x="550" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-3" x="550" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-4" x="550" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-5" x="550" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-25-6" x="550" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-0" x="572" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-1" x="572" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-2" x="572" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-3" x="572" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-4" x="572" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-5" x="572" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-26-6" x="572" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-27-0" x="594" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-27-1" x="594" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-27-2" x="594" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-27-3" x="594" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0051;1"/>
+			</rect><rect id="c-27-4" x="594" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0656;1"/>
+			</rect><rect id="c-27-5" x="594" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0274;1"/>
+			</rect><rect id="c-27-6" x="594" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0338;1"/>
+			</rect><rect id="c-28-0" x="616" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-28-1" x="616" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-28-2" x="616" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0057;1"/>
+			</rect><rect id="c-28-3" x="616" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-28-4" x="616" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-28-5" x="616" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-28-6" x="616" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0465;1"/>
+			</rect><rect id="c-29-0" x="638" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-1" x="638" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-2" x="638" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-3" x="638" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-4" x="638" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-5" x="638" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-29-6" x="638" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-0" x="660" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-1" x="660" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-2" x="660" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-3" x="660" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-4" x="660" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-30-5" x="660" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.0172;0.109;0.123;0.1262;1"/>
+			</rect><rect id="c-30-6" x="660" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.0172;0.0765;0.0771;0.0778;1"/>
+			</rect><rect id="c-31-0" x="682" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4825;1"/>
+			</rect><rect id="c-31-1" x="682" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.341;1"/>
+			</rect><rect id="c-31-2" x="682" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2282;1"/>
+			</rect><rect id="c-31-3" x="682" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0357;1"/>
+			</rect><rect id="c-31-4" x="682" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0567;1"/>
+			</rect><rect id="c-31-5" x="682" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0931;1"/>
+			</rect><rect id="c-31-6" x="682" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1096;1"/>
+			</rect><rect id="c-32-0" x="704" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3588;1"/>
+			</rect><rect id="c-32-1" x="704" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.253;1"/>
+			</rect><rect id="c-32-2" x="704" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0829;1"/>
+			</rect><rect id="c-32-3" x="704" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0567;1"/>
+			</rect><rect id="c-32-4" x="704" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0835;1"/>
+			</rect><rect id="c-32-5" x="704" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1083;1"/>
+			</rect><rect id="c-32-6" x="704" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1402;1"/>
+			</rect><rect id="c-33-0" x="726" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3416;1"/>
+			</rect><rect id="c-33-1" x="726" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2588;1"/>
+			</rect><rect id="c-33-2" x="726" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2581;1"/>
+			</rect><rect id="c-33-3" x="726" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0829;1"/>
+			</rect><rect id="c-33-4" x="726" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0943;1"/>
+			</rect><rect id="c-33-5" x="726" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.0956;1"/>
+			</rect><rect id="c-33-6" x="726" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1581;1"/>
+			</rect><rect id="c-34-0" x="748" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3569;1"/>
+			</rect><rect id="c-34-1" x="748" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3416;1"/>
+			</rect><rect id="c-34-2" x="748" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.3397;0.3576;1"/>
+			</rect><rect id="c-34-3" x="748" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.2632;0.2664;0.2696;0.5245;1"/>
+			</rect><rect id="c-34-4" x="748" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.095;0.1109;0.2294;0.2358;1"/>
+			</rect><rect id="c-34-5" x="748" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.1402;1"/>
+			</rect><rect id="c-34-6" x="748" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.2556;1"/>
+			</rect><rect id="c-35-0" x="770" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.3779;0.3945;0.413;0.4302;1"/>
+			</rect><rect id="c-35-1" x="770" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.3576;1"/>
+			</rect><rect id="c-35-2" x="770" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-35-3" x="770" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-35-4" x="770" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-35-5" x="770" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-35-6" x="770" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-0" x="792" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-1" x="792" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-2" x="792" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-3" x="792" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-4" x="792" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-5" x="792" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-36-6" x="792" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-0" x="814" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-1" x="814" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-2" x="814" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-3" x="814" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-4" x="814" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-5" x="814" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-37-6" x="814" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-0" x="836" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-1" x="836" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-2" x="836" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-3" x="836" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-4" x="836" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-5" x="836" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-38-6" x="836" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-39-0" x="858" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-39-1" x="858" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-39-2" x="858" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-39-3" x="858" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4512;1"/>
+			</rect><rect id="c-39-4" x="858" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4767;1"/>
+			</rect><rect id="c-39-5" x="858" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.478;1"/>
+			</rect><rect id="c-39-6" x="858" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-0" x="880" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-1" x="880" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-2" x="880" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-3" x="880" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-4" x="880" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-5" x="880" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-40-6" x="880" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-41-0" x="902" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-41-1" x="902" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.6756;1"/>
+			</rect><rect id="c-41-2" x="902" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4519;1"/>
+			</rect><rect id="c-41-3" x="902" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-41-4" x="902" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4774;1"/>
+			</rect><rect id="c-41-5" x="902" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-41-6" x="902" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-42-0" x="924" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-42-1" x="924" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-42-2" x="924" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.7527;1"/>
+			</rect><rect id="c-42-3" x="924" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.4755;1"/>
+			</rect><rect id="c-42-4" x="924" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-42-5" x="924" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-42-6" x="924" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-0" x="946" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-1" x="946" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-2" x="946" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.7425;0.7508;1"/>
+			</rect><rect id="c-43-3" x="946" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-4" x="946" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-5" x="946" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-43-6" x="946" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-0" x="968" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-1" x="968" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-2" x="968" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-3" x="968" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-4" x="968" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-44-5" x="968" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#39d353;#26a641;#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.6526;0.7234;0.856;0.8662;1"/>
+			</rect><rect id="c-44-6" x="968" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-0" x="990" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-1" x="990" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-2" x="990" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-3" x="990" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-4" x="990" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.6526;1"/>
+			</rect><rect id="c-45-5" x="990" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-45-6" x="990" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-0" x="1012" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-1" x="1012" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-2" x="1012" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.6941;1"/>
+			</rect><rect id="c-46-3" x="1012" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-4" x="1012" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-5" x="1012" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-46-6" x="1012" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-47-0" x="1034" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-47-1" x="1034" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#0e4429;#161b22;#161b22" keyTimes="0;0.6941;1"/>
+			</rect><rect id="c-47-2" x="1034" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#006d32;#0e4429;#161b22;#161b22" keyTimes="0;0.7157;0.74;1"/>
+			</rect><rect id="c-47-3" x="1034" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-47-4" x="1034" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-47-5" x="1034" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-47-6" x="1034" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-0" x="1056" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-1" x="1056" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-2" x="1056" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-3" x="1056" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-4" x="1056" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-5" x="1056" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-48-6" x="1056" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-0" x="1078" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-1" x="1078" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-2" x="1078" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-3" x="1078" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-4" x="1078" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-5" x="1078" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-49-6" x="1078" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-0" x="1100" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-1" x="1100" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-2" x="1100" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-3" x="1100" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-4" x="1100" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-5" x="1100" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-50-6" x="1100" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-0" x="1122" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-1" x="1122" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-2" x="1122" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-3" x="1122" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-4" x="1122" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-5" x="1122" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-51-6" x="1122" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-0" x="1144" y="15" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-1" x="1144" y="37" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-2" x="1144" y="59" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-3" x="1144" y="81" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-4" x="1144" y="103" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-5" x="1144" y="125" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><rect id="c-52-6" x="1144" y="147" width="20" height="20" rx="3" fill="#161b22">
+				<animate attributeName="fill" calcMode="discrete" dur="157000ms" repeatCount="indefinite"
+					values="#161b22;#161b22" keyTimes="0;1"/>
+			</rect><circle id="ball" cx="0" cy="0" r="5" fill="#ffffff" stroke="#aaaaaa" stroke-width="1">
+		<animateTransform attributeName="transform" type="translate"
+			calcMode="linear"
+			dur="157000ms" repeatCount="indefinite"
+			keyTimes="0;0.0006;0.0013;0.0019;0.0025;0.0032;0.0038;0.0045;0.0051;0.0057;0.0064;0.007;0.0076;0.0083;0.0089;0.0096;0.0102;0.0108;0.0115;0.0121;0.0127;0.0134;0.014;0.0147;0.0153;0.0159;0.0166;0.0172;0.0178;0.0185;0.0191;0.0198;0.0204;0.021;0.0217;0.0223;0.0229;0.0236;0.0242;0.0249;0.0255;0.0261;0.0268;0.0274;0.028;0.0287;0.0293;0.03;0.0306;0.0312;0.0319;0.0325;0.0331;0.0338;0.0344;0.0351;0.0357;0.0363;0.037;0.0376;0.0382;0.0389;0.0395;0.0402;0.0408;0.0414;0.0421;0.0427;0.0433;0.044;0.0446;0.0453;0.0459;0.0465;0.0472;0.0478;0.0484;0.0491;0.0497;0.0504;0.051;0.0516;0.0523;0.0529;0.0535;0.0542;0.0548;0.0554;0.0561;0.0567;0.0574;0.058;0.0586;0.0593;0.0599;0.0605;0.0612;0.0618;0.0625;0.0631;0.0637;0.0644;0.065;0.0656;0.0663;0.0669;0.0676;0.0682;0.0688;0.0695;0.0701;0.0707;0.0714;0.072;0.0727;0.0733;0.0739;0.0746;0.0752;0.0758;0.0765;0.0771;0.0778;0.0784;0.079;0.0797;0.0803;0.0809;0.0816;0.0822;0.0829;0.0835;0.0841;0.0848;0.0854;0.086;0.0867;0.0873;0.088;0.0886;0.0892;0.0899;0.0905;0.0911;0.0918;0.0924;0.0931;0.0937;0.0943;0.095;0.0956;0.0962;0.0969;0.0975;0.0982;0.0988;0.0994;0.1001;0.1007;0.1013;0.102;0.1026;0.1033;0.1039;0.1045;0.1052;0.1058;0.1064;0.1071;0.1077;0.1083;0.109;0.1096;0.1103;0.1109;0.1115;0.1122;0.1128;0.1134;0.1141;0.1147;0.1154;0.116;0.1166;0.1173;0.1179;0.1185;0.1192;0.1198;0.1205;0.1211;0.1217;0.1224;0.123;0.1236;0.1243;0.1249;0.1256;0.1262;0.1268;0.1275;0.1281;0.1287;0.1294;0.13;0.1307;0.1313;0.1319;0.1326;0.1332;0.1338;0.1345;0.1351;0.1358;0.1364;0.137;0.1377;0.1383;0.1389;0.1396;0.1402;0.1409;0.1415;0.1421;0.1428;0.1434;0.144;0.1447;0.1453;0.146;0.1466;0.1472;0.1479;0.1485;0.1491;0.1498;0.1504;0.1511;0.1517;0.1523;0.153;0.1536;0.1542;0.1549;0.1555;0.1562;0.1568;0.1574;0.1581;0.1587;0.1593;0.16;0.1606;0.1612;0.1619;0.1625;0.1632;0.1638;0.1644;0.1651;0.1657;0.1663;0.167;0.1676;0.1683;0.1689;0.1695;0.1702;0.1708;0.1714;0.1721;0.1727;0.1734;0.174;0.1746;0.1753;0.1759;0.1765;0.1772;0.1778;0.1785;0.1791;0.1797;0.1804;0.181;0.1816;0.1823;0.1829;0.1836;0.1842;0.1848;0.1855;0.1861;0.1867;0.1874;0.188;0.1887;0.1893;0.1899;0.1906;0.1912;0.1918;0.1925;0.1931;0.1938;0.1944;0.195;0.1957;0.1963;0.1969;0.1976;0.1982;0.1989;0.1995;0.2001;0.2008;0.2014;0.202;0.2027;0.2033;0.204;0.2046;0.2052;0.2059;0.2065;0.2071;0.2078;0.2084;0.2091;0.2097;0.2103;0.211;0.2116;0.2122;0.2129;0.2135;0.2141;0.2148;0.2154;0.2161;0.2167;0.2173;0.218;0.2186;0.2192;0.2199;0.2205;0.2212;0.2218;0.2224;0.2231;0.2237;0.2243;0.225;0.2256;0.2263;0.2269;0.2275;0.2282;0.2288;0.2294;0.2301;0.2307;0.2314;0.232;0.2326;0.2333;0.2339;0.2345;0.2352;0.2358;0.2365;0.2371;0.2377;0.2384;0.239;0.2396;0.2403;0.2409;0.2416;0.2422;0.2428;0.2435;0.2441;0.2447;0.2454;0.246;0.2467;0.2473;0.2479;0.2486;0.2492;0.2498;0.2505;0.2511;0.2518;0.2524;0.253;0.2537;0.2543;0.2549;0.2556;0.2562;0.2569;0.2575;0.2581;0.2588;0.2594;0.26;0.2607;0.2613;0.262;0.2626;0.2632;0.2639;0.2645;0.2651;0.2658;0.2664;0.267;0.2677;0.2683;0.269;0.2696;0.2702;0.2709;0.2715;0.2721;0.2728;0.2734;0.2741;0.2747;0.2753;0.276;0.2766;0.2772;0.2779;0.2785;0.2792;0.2798;0.2804;0.2811;0.2817;0.2823;0.283;0.2836;0.2843;0.2849;0.2855;0.2862;0.2868;0.2874;0.2881;0.2887;0.2894;0.29;0.2906;0.2913;0.2919;0.2925;0.2932;0.2938;0.2945;0.2951;0.2957;0.2964;0.297;0.2976;0.2983;0.2989;0.2996;0.3002;0.3008;0.3015;0.3021;0.3027;0.3034;0.304;0.3047;0.3053;0.3059;0.3066;0.3072;0.3078;0.3085;0.3091;0.3098;0.3104;0.311;0.3117;0.3123;0.3129;0.3136;0.3142;0.3149;0.3155;0.3161;0.3168;0.3174;0.318;0.3187;0.3193;0.3199;0.3206;0.3212;0.3219;0.3225;0.3231;0.3238;0.3244;0.325;0.3257;0.3263;0.327;0.3276;0.3282;0.3289;0.3295;0.3301;0.3308;0.3314;0.3321;0.3327;0.3333;0.334;0.3346;0.3352;0.3359;0.3365;0.3372;0.3378;0.3384;0.3391;0.3397;0.3403;0.341;0.3416;0.3423;0.3429;0.3435;0.3442;0.3448;0.3454;0.3461;0.3467;0.3474;0.348;0.3486;0.3493;0.3499;0.3505;0.3512;0.3518;0.3525;0.3531;0.3537;0.3544;0.355;0.3556;0.3563;0.3569;0.3576;0.3582;0.3588;0.3595;0.3601;0.3607;0.3614;0.362;0.3627;0.3633;0.3639;0.3646;0.3652;0.3658;0.3665;0.3671;0.3678;0.3684;0.369;0.3697;0.3703;0.3709;0.3716;0.3722;0.3728;0.3735;0.3741;0.3748;0.3754;0.376;0.3767;0.3773;0.3779;0.3786;0.3792;0.3799;0.3805;0.3811;0.3818;0.3824;0.383;0.3837;0.3843;0.385;0.3856;0.3862;0.3869;0.3875;0.3881;0.3888;0.3894;0.3901;0.3907;0.3913;0.392;0.3926;0.3932;0.3939;0.3945;0.3952;0.3958;0.3964;0.3971;0.3977;0.3983;0.399;0.3996;0.4003;0.4009;0.4015;0.4022;0.4028;0.4034;0.4041;0.4047;0.4054;0.406;0.4066;0.4073;0.4079;0.4085;0.4092;0.4098;0.4105;0.4111;0.4117;0.4124;0.413;0.4136;0.4143;0.4149;0.4156;0.4162;0.4168;0.4175;0.4181;0.4187;0.4194;0.42;0.4207;0.4213;0.4219;0.4226;0.4232;0.4238;0.4245;0.4251;0.4257;0.4264;0.427;0.4277;0.4283;0.4289;0.4296;0.4302;0.4308;0.4315;0.4321;0.4328;0.4334;0.434;0.4347;0.4353;0.4359;0.4366;0.4372;0.4379;0.4385;0.4391;0.4398;0.4404;0.441;0.4417;0.4423;0.443;0.4436;0.4442;0.4449;0.4455;0.4461;0.4468;0.4474;0.4481;0.4487;0.4493;0.45;0.4506;0.4512;0.4519;0.4525;0.4532;0.4538;0.4544;0.4551;0.4557;0.4563;0.457;0.4576;0.4583;0.4589;0.4595;0.4602;0.4608;0.4614;0.4621;0.4627;0.4634;0.464;0.4646;0.4653;0.4659;0.4665;0.4672;0.4678;0.4685;0.4691;0.4697;0.4704;0.471;0.4716;0.4723;0.4729;0.4736;0.4742;0.4748;0.4755;0.4761;0.4767;0.4774;0.478;0.4786;0.4793;0.4799;0.4806;0.4812;0.4818;0.4825;0.4831;0.4837;0.4844;0.485;0.4857;0.4863;0.4869;0.4876;0.4882;0.4888;0.4895;0.4901;0.4908;0.4914;0.492;0.4927;0.4933;0.4939;0.4946;0.4952;0.4959;0.4965;0.4971;0.4978;0.4984;0.499;0.4997;0.5003;0.501;0.5016;0.5022;0.5029;0.5035;0.5041;0.5048;0.5054;0.5061;0.5067;0.5073;0.508;0.5086;0.5092;0.5099;0.5105;0.5112;0.5118;0.5124;0.5131;0.5137;0.5143;0.515;0.5156;0.5163;0.5169;0.5175;0.5182;0.5188;0.5194;0.5201;0.5207;0.5214;0.522;0.5226;0.5233;0.5239;0.5245;0.5252;0.5258;0.5264;0.5271;0.5277;0.5284;0.529;0.5296;0.5303;0.5309;0.5315;0.5322;0.5328;0.5335;0.5341;0.5347;0.5354;0.536;0.5366;0.5373;0.5379;0.5386;0.5392;0.5398;0.5405;0.5411;0.5417;0.5424;0.543;0.5437;0.5443;0.5449;0.5456;0.5462;0.5468;0.5475;0.5481;0.5488;0.5494;0.55;0.5507;0.5513;0.5519;0.5526;0.5532;0.5539;0.5545;0.5551;0.5558;0.5564;0.557;0.5577;0.5583;0.559;0.5596;0.5602;0.5609;0.5615;0.5621;0.5628;0.5634;0.5641;0.5647;0.5653;0.566;0.5666;0.5672;0.5679;0.5685;0.5692;0.5698;0.5704;0.5711;0.5717;0.5723;0.573;0.5736;0.5743;0.5749;0.5755;0.5762;0.5768;0.5774;0.5781;0.5787;0.5793;0.58;0.5806;0.5813;0.5819;0.5825;0.5832;0.5838;0.5844;0.5851;0.5857;0.5864;0.587;0.5876;0.5883;0.5889;0.5895;0.5902;0.5908;0.5915;0.5921;0.5927;0.5934;0.594;0.5946;0.5953;0.5959;0.5966;0.5972;0.5978;0.5985;0.5991;0.5997;0.6004;0.601;0.6017;0.6023;0.6029;0.6036;0.6042;0.6048;0.6055;0.6061;0.6068;0.6074;0.608;0.6087;0.6093;0.6099;0.6106;0.6112;0.6119;0.6125;0.6131;0.6138;0.6144;0.615;0.6157;0.6163;0.617;0.6176;0.6182;0.6189;0.6195;0.6201;0.6208;0.6214;0.6221;0.6227;0.6233;0.624;0.6246;0.6252;0.6259;0.6265;0.6272;0.6278;0.6284;0.6291;0.6297;0.6303;0.631;0.6316;0.6322;0.6329;0.6335;0.6342;0.6348;0.6354;0.6361;0.6367;0.6373;0.638;0.6386;0.6393;0.6399;0.6405;0.6412;0.6418;0.6424;0.6431;0.6437;0.6444;0.645;0.6456;0.6463;0.6469;0.6475;0.6482;0.6488;0.6495;0.6501;0.6507;0.6514;0.652;0.6526;0.6533;0.6539;0.6546;0.6552;0.6558;0.6565;0.6571;0.6577;0.6584;0.659;0.6597;0.6603;0.6609;0.6616;0.6622;0.6628;0.6635;0.6641;0.6648;0.6654;0.666;0.6667;0.6673;0.6679;0.6686;0.6692;0.6699;0.6705;0.6711;0.6718;0.6724;0.673;0.6737;0.6743;0.675;0.6756;0.6762;0.6769;0.6775;0.6781;0.6788;0.6794;0.6801;0.6807;0.6813;0.682;0.6826;0.6832;0.6839;0.6845;0.6851;0.6858;0.6864;0.6871;0.6877;0.6883;0.689;0.6896;0.6902;0.6909;0.6915;0.6922;0.6928;0.6934;0.6941;0.6947;0.6953;0.696;0.6966;0.6973;0.6979;0.6985;0.6992;0.6998;0.7004;0.7011;0.7017;0.7024;0.703;0.7036;0.7043;0.7049;0.7055;0.7062;0.7068;0.7075;0.7081;0.7087;0.7094;0.71;0.7106;0.7113;0.7119;0.7126;0.7132;0.7138;0.7145;0.7151;0.7157;0.7164;0.717;0.7177;0.7183;0.7189;0.7196;0.7202;0.7208;0.7215;0.7221;0.7228;0.7234;0.724;0.7247;0.7253;0.7259;0.7266;0.7272;0.7279;0.7285;0.7291;0.7298;0.7304;0.731;0.7317;0.7323;0.733;0.7336;0.7342;0.7349;0.7355;0.7361;0.7368;0.7374;0.738;0.7387;0.7393;0.74;0.7406;0.7412;0.7419;0.7425;0.7431;0.7438;0.7444;0.7451;0.7457;0.7463;0.747;0.7476;0.7482;0.7489;0.7495;0.7502;0.7508;0.7514;0.7521;0.7527;0.7533;0.754;0.7546;0.7553;0.7559;0.7565;0.7572;0.7578;0.7584;0.7591;0.7597;0.7604;0.761;0.7616;0.7623;0.7629;0.7635;0.7642;0.7648;0.7655;0.7661;0.7667;0.7674;0.768;0.7686;0.7693;0.7699;0.7706;0.7712;0.7718;0.7725;0.7731;0.7737;0.7744;0.775;0.7757;0.7763;0.7769;0.7776;0.7782;0.7788;0.7795;0.7801;0.7808;0.7814;0.782;0.7827;0.7833;0.7839;0.7846;0.7852;0.7859;0.7865;0.7871;0.7878;0.7884;0.789;0.7897;0.7903;0.7909;0.7916;0.7922;0.7929;0.7935;0.7941;0.7948;0.7954;0.796;0.7967;0.7973;0.798;0.7986;0.7992;0.7999;0.8005;0.8011;0.8018;0.8024;0.8031;0.8037;0.8043;0.805;0.8056;0.8062;0.8069;0.8075;0.8082;0.8088;0.8094;0.8101;0.8107;0.8113;0.812;0.8126;0.8133;0.8139;0.8145;0.8152;0.8158;0.8164;0.8171;0.8177;0.8184;0.819;0.8196;0.8203;0.8209;0.8215;0.8222;0.8228;0.8235;0.8241;0.8247;0.8254;0.826;0.8266;0.8273;0.8279;0.8286;0.8292;0.8298;0.8305;0.8311;0.8317;0.8324;0.833;0.8337;0.8343;0.8349;0.8356;0.8362;0.8368;0.8375;0.8381;0.8388;0.8394;0.84;0.8407;0.8413;0.8419;0.8426;0.8432;0.8438;0.8445;0.8451;0.8458;0.8464;0.847;0.8477;0.8483;0.8489;0.8496;0.8502;0.8509;0.8515;0.8521;0.8528;0.8534;0.854;0.8547;0.8553;0.856;0.8566;0.8572;0.8579;0.8585;0.8591;0.8598;0.8604;0.8611;0.8617;0.8623;0.863;0.8636;0.8642;0.8649;0.8655;0.8662;0.8668;0.8674;0.8681;0.8687;0.8693;0.87;0.8706;0.8713;0.8719;0.8725;0.8732;0.8738;0.8744;0.8751;0.8757;0.8764;0.877;0.8776;0.8783;0.8789;0.8795;0.8802;0.8808;0.8815;0.8821;0.8827;0.8834;0.884;0.8846;0.8853;0.8859;0.8866;0.8872;0.8878;0.8885;0.8891;0.8897;0.8904;0.891;0.8917;0.8923;0.8929;0.8936;0.8942;0.8948;0.8955;0.8961;0.8967;0.8974;0.898;0.8987;0.8993;0.8999;0.9006;0.9012;0.9018;0.9025;0.9031;0.9038;0.9044;0.905;0.9057;0.9063;0.9069;0.9076;0.9082;0.9089;0.9095;0.9101;0.9108;0.9114;0.912;0.9127;0.9133;0.914;0.9146;0.9152;0.9159;0.9165;0.9171;0.9178;0.9184;0.9191;0.9197;0.9203;0.921;0.9216;0.9222;0.9229;0.9235;0.9242;0.9248;0.9254;0.9261;0.9267;0.9273;0.928;0.9286;0.9293;0.9299;0.9305;0.9312;0.9318;0.9324;0.9331;0.9337;0.9344;0.935;0.9356;0.9363;0.9369;0.9375;0.9382;0.9388;0.9395;0.9401;0.9407;0.9414;0.942;0.9426;0.9433;0.9439;0.9446;0.9452;0.9458;0.9465;0.9471;0.9477;0.9484;0.949;0.9496;0.9503;0.9509;0.9516;0.9522;0.9528;0.9535;0.9541;0.9547;0.9554;0.956;0.9567;0.9573;0.9579;0.9586;0.9592;0.9598;0.9605;0.9611;0.9618;0.9624;0.963;0.9637;0.9643;0.9649;0.9656;0.9662;0.9669;0.9675;0.9681;0.9688;0.9694;0.97;0.9707;0.9713;0.972;0.9726;0.9732;0.9739;0.9745;0.9751;0.9758;0.9764;0.9771;0.9777;0.9783;0.979;0.9796;0.9802;0.9809;0.9815;0.9822;0.9828;0.9834;0.9841;0.9847;0.9853;0.986;0.9866;0.9873;0.9879;0.9885;0.9892;0.9898;0.9904;0.9911;0.9917;0.9924;0.993;0.9936;0.9943;0.9949;0.9955;0.9962;0.9968;0.9975;0.9981;0.9987;0.9994;1"
+			values="581.13,123.90000000000002;564.63,103.00000000000004;548.13,82.10000000000005;531.63,61.200000000000074;544.37,40.30000000000008;560.87,19.62;577.37,40.519999999999996;593.87,61.41999999999998;610.37,72.89666666666668;597.63,51.996666666666684;581.13,31.096666666666696;564.63,26.586666666666666;548.13,47.48666666666666;531.63,68.38666666666664;515.13,89.28666666666662;498.63,87.93;489.37000000000006,97.55333333333333;505.87000000000006,80.96333333333335;522.37,60.06333333333336;538.87,39.16333333333338;555.37,19.62;571.87,40.519999999999996;588.37,61.41999999999998;604.87,82.31999999999996;621.37,103.21999999999996;637.87,124.11999999999995;654.37,145.01999999999992;641.63,129.96999999999986;625.13,109.06999999999988;608.63,88.16999999999989;592.13,67.2699999999999;575.63,46.36999999999992;559.13,25.469999999999924;542.63,33.55333333333333;526.13,54.45333333333332;509.63,75.3533333333333;493.13,96.25333333333329;494.87000000000006,117.15333333333328;511.37000000000006,138.05333333333326;527.87,158.95333333333326;545.2628093512885,170.64503429189332;567.1196654590191,155.43524004325332;588.9765215667496,140.22544579461328;571.1659532435579,125.01565154597324;549.3090971358273,109.80585729733322;527.4522410280968,94.59606304869318;505.59538492036614,79.38626880005316;486.62000000000006,64.17647455141312;508.4768561077306,71.75986283242669;530.3337122154612,86.96965708106671;552.1905683231918,102.17945132970675;574.0474244309223,117.38924557834677;595.9042805386529,132.59903982698683;617.7611366463834,137.31006858378666;639.617992754114,122.10027433514662;661.4748488618445,106.8904800865066;673.7371906487116,91.68068583786656;651.880334540981,76.47089158922654;630.0234784332504,61.26109734058651;608.1666223255198,46.05130309194648;586.3097662177893,30.841508843306457;564.4529101100587,22.15496570810667;542.5960540023282,37.36475995674668;520.7391978945976,52.57455420538671;498.882341786867,67.78434845402674;477.02548567913647,82.99414270266678;471.9056187025769,98.2039369513068;493.7624748103075,113.41373119994682;515.619330918038,128.62352544858686;537.4761870257686,143.8333196972269;559.3330431334991,159.04311394586693;581.1898992412297,173.18;604.4108618267727,160.147467759456;595.8993582763046,147.11493551891198;572.6783956907616,134.08240327836796;549.4574331052186,121.04987103782395;526.2364705196755,108.01733879727993;503.0155079341325,94.98480655673596;479.79454534858945,81.952274316192;472.3603208618477,68.91974207564805;495.5812834473908,55.88720983510408;518.8022460329338,42.854677594560094;542.0232086184768,29.82214535401611;565.2441712040198,21.79208870675733;588.4651337895629,34.82462094730131;611.6860963751059,47.8571531878453;634.907058960649,60.889685428389285;658.128021546192,73.92221766893323;681.348984131735,86.95474990947719;695.5098395690761,98.38;672.2888769835331,85.34746775945604;649.0679143979901,72.31493551891208;625.8469518124471,59.282403278368136;602.625989226904,46.24987103782415;579.405026641361,33.21733879728016;556.1840640558179,20.184806556736177;532.9631014702749,30.480443533786655;509.74213888473184,43.51297577433064;486.62000000000006,56.54550801487463;509.8409625855431,69.57804025541859;533.0619251710862,82.61057249596254;556.2828877566292,95.6431047365065;579.5038503421722,108.67563697705047;577.7695187072285,121.70816921759449;554.5485561216855,134.74070145813852;531.3275935361424,147.77323369868253;508.10663095059937,160.80576593922655;484.88566836505635,173.18;498.09078770225,150.0567471299889;511.29590703944365,126.93349425997783;524.5010263766374,103.81024138996673;537.706145713831,80.68698851995559;550.9112650510247,57.56373564994444;564.1163843882183,34.4404827799333;577.321503725412,27.32775095667038;590.5266230626056,50.45100382668152;603.7317423997993,73.57425669669267;616.936861736993,96.69750956670381;630.1419810741867,119.82076243671492;643.3471004113803,142.944015306726;655.38,166.0672681767371;667.0671784857593,175.37118512736427;691.0335206367249,179.4024343166293;714.9664657384365,191.07608579157323;586.9888241836186,142.8543914208427;610.9217692853301,131.18073994589875;634.8547143870417,119.50708847095481;658.7876594887532,107.83343699601087;682.7206045904647,96.15978552106696;706.6535496921763,84.4861340461231;713.4023516327628,93.34804289578656;689.4694065310513,92.54317426252805;665.5364614293397,80.86952278758419;641.6035163276282,69.19587131264029;617.6705712259167,57.522219837696426;593.7376261242051,45.848568362752545;569.8046810224936,34.17491688780866;545.871735920782,22.501265412864765;521.9387908190705,27.40243431662926;516.5976483672372,39.07608579157315;540.5305934689487,50.74973726651703;564.4635385706603,62.42338874146091;588.3964836723718,74.09704021640479;612.3294287740833,85.77069169134867;636.2623738757949,97.44434316629255;660.1953189775064,109.11799464123646;684.128264079218,120.38;708.0612091809296,108.70634852505606;731.9941542826411,107.35904557516822;731.4135274491442,119.03269705011216;707.4805823474327,110.65195710421338;683.5476372457211,98.97830562926947;659.6146921440096,87.3046541543256;635.6817470422981,75.63100267938171;611.7488019405865,63.95735120443784;587.815856838875,52.28369972949396;563.8829117371635,40.61004825455008;539.9499666354519,28.93639677960619;516.0170215337404,21.565608579157313;492.08407643202884,33.23926005410121;468.1511313303173,26.858520108202413;484.564120918093,23.51121715831463;508.49706601980455,35.184868633258525;532.430011121516,46.858520108202406;556.3629562232276,58.53217158314628;580.2959013249391,70.20582305809016;604.2288464266506,81.87947453303404;628.1617915283622,93.55312600797792;652.0947366300737,105.22677748292182;676.0276817317853,116.90042895786576;699.38,128.5740804328097;692.5976483672372,140.24773190775363;716.5305934689488,134.5975656833707;740.4635385706604,122.92391420842677;723.435879081907,111.25026273348283;699.5029339801955,99.57661125853892;675.569988878484,87.90295978359504;651.6370437767724,76.22930830865116;627.7040986750609,64.55565683370727;603.7711535733494,52.882005358763394;579.8382084716378,41.20835388381952;555.9052633699263,29.534702408875628;531.9723182682147,19.62;508.0393731665032,31.293651474943893;484.10642806479166,42.96730294988778;468.60882418361865,54.640954424831655;492.5417692853302,66.31460589977553;516.4747143870417,77.98825737471941;540.4076594887532,89.66190884966329;564.3406045904647,101.33556032460717;588.2735496921763,113.00921179955111;612.2064947938878,124.68286327449505;636.1394398955994,136.356514749439;651.3911758163814,148.03016622438292;627.4582307146699,159.70381769932686;603.5252856129583,171.3774691742708;611.6365221772118,165.67762974527147;635.7698495744477,154.42407436317865;651.3577787671273,143.17051898108585;627.2244513698914,131.91696359899305;603.0911239726555,120.66340821690024;578.9577965754196,109.40985283480742;554.8244691781837,98.15629745271458;530.6911417809478,86.90274207062171;506.55781438371184,75.64918668852886;482.4244869864759,64.39563130643597;458.29115958924,53.14207592434311;450.66444246574537,41.88852054225025;474.7977698629813,30.634965160157375;498.9310972602172,19.62;523.0644246574531,30.87355538209286;547.197752054689,42.12711076418573;571.3310794519249,53.3806661462786;595.4644068491608,64.63422152837146;619.5977342463967,75.88777691046434;643.7310616436326,87.1413322925572;667.8643890408686,98.39488767465006;691.9977164381045,109.6484430567429;716.1310438353404,120.90199843883572;740.2643712325763,132.1555538209285;723.2688938356367,142.38;699.1355664384008,131.1264446179072;675.0022390411649,119.87288923581438;650.868911643929,108.61933385372157;626.7355842466931,97.36577847162873;602.6022568494571,86.11222308953586;578.4689294522212,74.85866770744299;554.3356020549853,63.60511232535012;530.2022746577494,52.35155694325725;506.0689472605135,41.09800156116438;481.93561986327757,29.844446179071518;457.80229246604165,19.62;433.66896506880573,30.87355538209286;409.5356376715698,23.00203718158928;410.686663698618,27.122370254728573;434.81999109585394,38.37592563682144;458.95331849308985,49.62948101891431;483.08664589032577,60.883036401007175;507.2199732875617,72.13659178310004;531.3533006847975,83.39014716519291;555.4866280820335,94.64370254728577;579.6199554792694,105.89725792937864;603.7532828765053,117.15081331147144;627.8866102737412,128.40436869356427;652.0199376709771,139.65792407565706;676.153265068213,150.91147945774986;700.286592465449,162.1650348398427;724.4199198626849,173.4185902219355;716.3754773969396,177.24677769104642;692.2421499997037,163.80203718158933;668.1088226024677,152.54848179949653;643.9754952052318,141.2949264174037;619.8421678079959,130.0413710353109;595.70884041076,118.7878156532181;571.5755130135241,107.53426027112529;547.4421856162882,96.28070488903244;523.3088582190522,85.02714950693957;499.17553082181627,73.77359412484671;475.04220342458035,62.52003874275383;450.90887602734443,51.26648336066097;426.7755486301085,40.0129279785681;402.6422212328726,28.759372596475245;378.5088938356367,21.495592563682145;354.37556643840077,32.38;330.2422390411651,21.126444617907147;306.10891164392945,28.997962818410713;281.97558424669376,24.87762974527143;257.84225684945807,25.246777691046425;233.70892945222238,36.50033307313928;209.5756020549867,47.75388845523215;185.442274657751,59.00744383732502;161.3089472605153,70.26099921941788;137.17561986327965,81.51455460151075;113.04229246604396,92.76810998360362;88.90896506880827,104.02166536569648;64.77563767157254,115.27522074778929;40.6423102743368,114.7532223089536;32.66444246574524,103.49966692686078;56.79776986298097,92.24611154476791;80.93109726021672,80.99255616267504;105.0644246574524,69.73900078058219;129.1977520546881,63.495592563682145;153.33107945192378,74.74914794577501;177.46440684915947,86.00270332786788;201.59773424639516,97.25625870996075;225.73106164363085,100.14607280201434;249.8643890408665,88.89251741992148;273.9977164381022,77.6389620378286;298.1310438353379,66.38540665573575;322.2643712325736,67.24677769104643;305.2688938356369,74.50440743631785;281.1355664384012,63.250852054224985;257.0022390411655,51.99729667213212;232.86891164392986,40.74374129003925;208.73558424669417,29.490185907946397;184.6022568494585,19.62;160.46892945222282,30.873555382092853;136.33560205498713,24.87762974527143;112.20227465775146,25.246777691046425;90.62,36.50033307313928;114.75332739723568,47.75388845523215;138.88665479447135,59.00744383732502;163.01998219170704,70.26099921941788;187.15330958894273,81.51455460151075;211.28663698617842,92.76810998360362;235.41996438341408,104.02166536569648;259.5532917806498,115.27522074778929;283.68661917788546,126.5287761298821;307.81994657512115,137.78233151197492;331.95327397235684,149.03588689406772;339.33555753425475,160.28944227616051;315.20223013701906,171.54299765825334;305.4469546003133,151.74323564231116;298.56728943571346,126.01911841308456;291.68762427111363,100.29500118385795;284.80795910651386,74.5708839546314;277.92829394191403,48.846766725404834;271.0486287773142,23.122649496178262;264.1689636127144,41.056764357688806;257.2892984481146,66.78088158691538;250.40963328351478,92.50499881614193;243.52996811891495,118.22911604536851;236.65030295431515,143.95323327459514;229.77063778971532,169.67735050382174;247.5451810901369,161.587213320934;270.2505660835628,147.67586930605484;292.95595107698864,133.76452529117563;315.6613360704145,132.2571146716264;338.3667210638404,146.16845868650557;361.0721060572661,160.07980270138478;383.77749105069176,173.99114671626396;403.00452204896146,157.24504782530647;407.20287993358716,159.18097130481613;392.56904569414223,168.81632205121278;393.7987847275689,142.6342543584894;388.9449891680459,136.34735589757446;384.0911936085229,162.52942359029785;393.7309595273793,167.5532223089536;417.8642869246152,156.2996669268608;431.35777876712734,153.37118512736427;407.2244513698914,164.62474050945707;383.0911239726555,173.18;407.2244513698914,161.9264446179072;431.35777876712734,150.67288923581438;455.49110616436326,157.12237025472854;437.26889383563673,168.37592563682136;429.2244513698914,169.42881487263574;453.35777876712734,158.17525949054294;477.49110616436326,151.49559256368212;501.6244335615992,162.74914794577495;525.7577609588351,174.00270332786775;549.2849720038535,162.5989721574003;572.6909597784284,149.90173874628064;596.0969475530034,137.204505335161;619.5029353275783,124.50727192404136;642.9089231021532,111.81003851292171;666.314910876728,99.11280510180208;689.720898651303,86.4155716906825;713.1268864258776,92.08482227407973;736.532874200452,104.78205568519931;727.7760081502837,117.47928909631896;704.3700203757093,130.17652250743862;680.9640326011344,142.87375591855826;657.5580448265595,155.5709893296779;634.1520570519845,168.26822274079754;626.5925076680132,169.42881487263574;650.7258350652492,158.17525949054294;674.8591624624851,146.92170410845011;698.992489859721,135.66814872635732;723.1258172569569,124.4145933442645;743.38,113.16103796217169;719.2466726027641,101.90748258007888;695.1133452055282,90.65392719798601;670.9800178082922,79.40037181589314;646.8466904110563,68.14681643380027;622.7133630138204,56.89326105170741;598.5800356165845,45.63970566961457;574.4467082193486,34.38615028752173;550.3133808221127,23.132594905428874;526.1800534248767,27.12237025472857;502.04672602764083,38.37592563682142;477.9133986304049,49.62948101891426;453.780071233169,60.883036401007104;454.686663698618,72.13659178309997;478.81999109585394,83.39014716519284;502.95331849308985,94.64370254728571;527.0866458903257,105.89725792937855;551.2199732875616,117.15081331147137;575.3533006847975,128.40436869356418;599.4866280820335,139.65792407565698;623.6199554792694,150.9114794577498;647.7532828765053,162.1650348398426;671.8866102737412,173.18;680.6347505895059,148.02985007965765;689.3828909052706,122.87970015931529;698.1310312210353,97.72955023897296;706.8791715367998,72.57940031863066;715.627311852564,74.19507496017115;724.3754521683283,99.34522488051346;733.1235924840925,124.4953748008558;741.8717327998567,149.64552472119814;737.5479064561572,173.18;733.3132721524663,146.89068901028404;729.0786378487753,120.60137802056805;724.8440035450844,94.31206703085208;726.1906899383234,68.02275604113609;730.4253242420143,79.14620732647732;734.6599585457053,105.4355183161933;738.8945928493962,131.72482930590928;743.1292271530871,158.01414029562525;746.6439394334711,164.33092646523886;748.7188076672415,137.78370586095542;750.7936759010119,111.23648525667195;752.8685441347823,123.3181470695223;754.9434123685526,149.86536767380574;757.018280602323,173.18;757.3043205079342,146.55335580339886;757.5903604135455,119.92671160679768;757.8764003191568,114.49554806553373;758.162440224768,141.1221922621349;758.4484801303793,167.74883645873604;758.5923933036264,155.42794606054952;758.6652431106916,128.79986515137378;758.7380929177567,105.62;758.8109427248219,132.24808090917574;758.8837925318869,158.87616181835148;750.8879166041851,169.42881487263574;726.7545892069492,158.17525949054294;702.6212618097132,146.92170410845011;678.4879344124773,135.66814872635732;654.3546070152414,124.4145933442645;630.2212796180055,113.16103796217169;606.0879522207696,101.90748258007888;581.9546248235337,90.65392719798601;557.8212974262977,79.40037181589314;533.6879700290618,68.14681643380027;509.5546426318259,56.89326105170741;485.42131523459,45.63970566961457;461.2879878373541,34.38615028752173;437.15466044011816,23.132594905428892;413.02133304288225,27.122370254728565;406.66444246574537,38.37592563682141;430.7977698629813,49.62948101891424;454.9310972602172,60.88303640100708;479.0644246574531,72.13659178309996;503.19775205468903,83.39014716519281;527.3310794519249,94.64370254728568;551.4644068491608,105.89725792937854;575.5977342463967,117.15081331147135;599.7310616436326,128.40436869356415;623.8643890408686,139.65792407565698;647.9977164381045,150.91147945774978;672.1310438353404,162.16503483984258;696.2643712325763,173.4185902219354;688.219928766831,165.67762974527147;664.0866013695951,154.42407436317865;639.9532739723592,143.17051898108585;615.8199465751233,131.91696359899305;591.6866191778873,120.66340821690024;567.5532917806514,109.40985283480742;543.4199643834155,98.15629745271458;519.2866369861796,86.90274207062171;495.1533095889436,75.64918668852886;471.0199821917077,64.39563130643597;446.8866547944718,53.14207592434313;422.75332739723586,41.88852054225029;398.61999999999995,30.634965160157453;374.48667260276403,19.62;350.35334520552817,30.873555382092842;326.2200178082925,23.0020371815893;302.0866904110568,27.122370254728565;277.9533630138211,38.37592563682141;253.82003561658544,49.62948101891424;229.68670821934975,60.88303640100708;205.55338082211406,72.13659178309996;181.4200534248784,83.39014716519281;157.28672602764271,94.64370254728568;133.15339863040703,105.89725792937854;109.02007123317135,117.15081331147135;84.88674383593566,128.40436869356415;72.64222123287261,139.65792407565698;96.77554863010829,150.91147945774978;120.90887602734398,162.16503483984258;145.04220342457967,173.18;128.3743504039764,152.41361669227007;111.70649738337315,166.92531942310828;96.11107432769239,158.53941330551;81.05186625447286,136.578533263775;65.99265818125333,114.61765322203996;50.93345010803381,92.65677318030492;35.87424203481428,70.69589313856984;27.129868012203254,48.73501309683477;42.18907608542278,26.774133055099693;57.248284158642306,34.26058669449005;51.340527951186985,56.221466736225125;36.281319877967455,78.18234677796019;21.222111804747932,100.14322681969527;6.162903731528404,122.1041068614303;17.169340061016275,144.0649869031653;32.2285481342358,127.52953378546312;47.28775620745533,105.56865374372809;62.34696428067486,83.60777370199301;77.40617235389439,61.646893660257945;92.46538042711393,39.686013618522864;107.52458850033345,19.62;122.58379657355297,41.58088004173507;137.6430046467725,63.54176008347015;152.70221271999202,85.50264012520523;167.76142079321156,107.46352016694028;182.82062886643115,129.4244002086753;197.87983693965077,151.38528025041032;212.93904501287042,173.18;236.5417350627264,160.85226612834188;260.1444251125823,148.52453225668378;283.7471151624383,136.19679838502566;307.34980521229426,127.62;330.9524952621502,139.9477338716581;354.5551853120062,152.27546774331623;378.1578753618624,164.60320161497435;401.76056541171863,176.93093548663245;425.8054532510579,163.80203718158933;449.9387806482938,152.54848179949653;474.0721080455297,157.12237025472854;498.20543544276563,168.37592563682136;522.3387628400016,179.62948101891416;546.4720902372375,190.88303640100696;587.0222212328727,142.9244074363179;611.1555486301086,131.67085205422507;635.2888760273445,120.41729667213225;659.4222034245804,109.16374129003944;683.5555308218163,97.91018590794661;707.6888582190522,86.65663052585374;731.8221856162882,75.40307514376087;731.313336301382,64.149519761668;707.1800089041461,52.895964379575155;726.7311061643633,41.64240899748231;739.3577787671273,47.12237025472856;715.2244513698914,58.3759256368214;691.0911239726555,69.62948101891428;666.9577965754196,80.88303640100713;642.8244691781837,92.1365917831;618.6911417809478,103.39014716519286;594.5578143837118,114.64370254728567;570.4244869864759,125.89725792937848;546.29115958924,137.1508133114713;522.1578321920041,148.4043686935641;498.0245047947682,159.65792407565692;473.89117739753226,170.91147945774972;473.89117739753226,167.5532223089536;498.0245047947682,156.2996669268608;522.1578321920041,145.046111544768;546.29115958924,133.79255616267517;570.4244869864759,122.53900078058237;594.5578143837118,111.28544539848956;618.6911417809478,100.03189001639673;642.8244691781837,88.77833463430386;666.9577965754196,77.52477925221099;691.0911239726555,66.27122387011812;715.2244513698914,55.01766848802527;739.3577787671273,43.76411310593243;763.4911061643633,45.24677769104642;745.2688938356367,52.50440743631786;721.1355664384008,41.25085205422502;697.0022390411649,48.9979628184107;672.868911643929,60.25151820050354;648.7355842466931,71.50507358259641;624.6022568494571,82.75862896468928;600.4689294522212,94.01218434678215;576.3356020549853,105.26573972887499;552.2022746577494,116.5192951109678;528.0689472605135,127.77285049306062;503.93561986327757,139.02640587515344;479.80229246604165,150.27996125724624;455.66896506880573,161.53351663933904;431.5356376715698,172.78707202143184;432.5112693422739,151.56000360471853;432.38128825785395,127.62;426.3838647735618,153.56399567433778;425.4082331028577,171.3044074363179;449.5415605000936,160.05085205422506;473.67488789732954,148.79729667213226;497.80821529456546,137.54374129003946;521.9415426918014,126.29018590794664;546.0748700890373,115.03663052585382;570.2081974862732,103.78307514376101;594.3415248835091,92.52951976166815;618.474852280745,81.27596437957529;642.608179677981,70.02240899748242;666.7415070752169,58.76885361538955;690.8748344724528,47.51529823329671;715.0081618696887,36.26174285120388;739.1414892669246,25.008187469111036;763.2748166641605,25.246777691046425;745.2688938356367,36.50033307313926;721.1355664384008,47.7538884552321;697.0022390411649,59.00744383732494;672.868911643929,70.26099921941781;648.7355842466931,81.51455460151068;624.6022568494571,92.76810998360354;600.4689294522212,104.0216653656964;576.3356020549853,115.2752207477892;552.2022746577494,126.52877612988202;528.0689472605135,137.78233151197483;503.93561986327757,149.03588689406763;479.80229246604165,160.28944227616046;455.66896506880573,171.54299765825326;455.66896506880573,167.5532223089536;479.80229246604165,156.2996669268608;503.93561986327757,145.046111544768;528.0689472605135,133.79255616267517;552.2022746577494,122.53900078058237;576.3356020549853,111.28544539848956;600.4689294522212,100.03189001639673;624.6022568494571,88.77833463430386;648.7355842466931,77.52477925221099;672.868911643929,66.27122387011812;697.0022390411649,55.01766848802527;721.1355664384008,43.76411310593243;745.2688938356367,32.5105577238396;765.38,21.25700234174675;741.2466726027641,28.997962818410702;717.1133452055282,40.25151820050354;692.9800178082922,51.50507358259638;668.8466904110563,62.75862896468923;644.7133630138204,74.0121843467821;620.5800356165845,85.26573972887496;596.4467082193486,96.51929511096783;572.3133808221127,107.77285049306067;548.1800534248767,119.02640587515349;524.0467260276408,130.27996125724627;499.9133986304049,141.5335166393391;475.780071233169,152.7870720214319;451.6467438359331,164.04062740352472;427.51341643869716,175.29418278561752;443.6023013701878,163.80203718158933;467.7356287674237,152.54848179949653;491.8689561646596,141.2949264174037;516.0022835618955,130.0413710353109;540.1356109591314,118.7878156532181;564.2689383563674,107.53426027112529;588.4022657536033,96.28070488903244;612.5355931508392,85.02714950693957;636.6689205480751,73.77359412484671;660.802247945311,62.52003874275383;684.9355753425469,51.26648336066099;709.0689027397829,40.01292797856816;733.2022301370188,28.759372596475316;757.3355575342547,21.49559256368214;753.313336301382,32.74914794577498;729.1800089041461,44.00270332786782;705.0466815069102,55.25625870996066;680.9133541096743,66.50981409205352;656.7800267124384,77.76336947414639;632.6466993152025,89.01692485623926;608.5133719179665,100.27048023833213;584.3800445207306,111.52403562042494;560.2467171234947,122.77759100251775;536.1133897262588,134.03114638461057;511.98006232902287,145.28470176670336;487.84673493178695,156.5382571487962;463.71340753455104,167.791812530889;447.6245226030604,171.3044074363179;471.75785000029634,160.05085205422506;495.89117739753226,148.79729667213226;520.0245047947682,137.54374129003946;544.1578321920041,126.29018590794664;568.29115958924,115.03663052585382;592.4244869864759,103.78307514376101;616.5578143837118,92.52951976166815;640.6911417809478,81.27596437957529;664.8244691781837,70.02240899748242;688.9577965754196,58.76885361538955;713.0911239726555,47.51529823329671;737.2244513698914,36.26174285120388;761.3577787671273,25.008187469111036;749.2911150685094,25.246777691046425;725.1577876712735,36.50033307313926;701.0244602740376,47.7538884552321;676.8911328768016,59.00744383732494;652.7578054795657,70.26099921941781;628.6244780823298,81.51455460151068;604.4911506850939,92.76810998360354;580.357823287858,104.0216653656964;556.224495890622,115.2752207477892;532.0911684933861,126.52877612988202;507.9578410961502,137.78233151197483;483.8245136989143,149.03588689406763;459.6911863016784,160.28944227616046;435.55785890444247,171.54299765825326;435.55785890444247,167.5532223089536;459.6911863016784,156.2996669268608;483.8245136989143,145.046111544768;507.9578410961502,133.79255616267517;532.0911684933861,122.53900078058237;556.224495890622,111.28544539848956;580.357823287858,100.03189001639673;604.4911506850939,88.77833463430386;628.6244780823298,77.52477925221099;652.7578054795657,66.27122387011812;676.8911328768016,55.01766848802527;701.0244602740376,43.76411310593243;725.1577876712735,32.5105577238396;749.2911150685094,21.25700234174675;773.4244424657453,28.997962818410702;797.5577698629812,40.25151820050354;821.6910972602171,51.50507358259638;845.824424657453,62.75862896468923;869.957752054689,74.0121843467821;894.0910794519249,68.87762974527142;877.2688938356367,57.62407436317856;853.1355664384008,46.37051898108572;829.0022390411649,35.11696359899288;804.868911643929,23.86340821690004;780.7355842466931,25.246777691046425;756.6022568494571,36.50033307313926;732.4689294522212,47.7538884552321;708.3356020549853,59.00744383732494;684.2022746577494,70.26099921941781;660.0689472605135,81.51455460151068;635.9356198632776,92.76810998360354;611.8022924660416,104.0216653656964;587.6689650688057,115.2752207477892;563.5356376715698,126.52877612988202;539.4023102743339,137.78233151197483;515.268982877098,149.03588689406763;491.13565547986207,160.28944227616046;467.00232808262615,171.54299765825326;467.00232808262615,167.5532223089536;491.13565547986207,156.2996669268608;515.268982877098,145.046111544768;539.4023102743339,133.79255616267517;563.5356376715698,122.53900078058237;587.6689650688057,111.28544539848956;611.8022924660416,100.03189001639673;635.9356198632776,88.77833463430386;660.0689472605135,77.52477925221099;684.2022746577494,66.27122387011812;708.3356020549853,55.01766848802527;732.4689294522212,43.76411310593243;756.6022568494571,32.5105577238396;780.7355842466931,21.25700234174675;804.868911643929,28.997962818410702;829.0022390411649,40.25151820050354;853.1355664384008,51.50507358259638;877.2688938356367,62.75862896468923;901.4022212328726,74.0121843467821;915.3577787671273,85.26573972887496;891.2244513698914,96.51929511096783;894.686663698618,107.77285049306067;877.2688938356367,119.02640587515349;853.1355664384008,111.00203718158933;829.0022390411649,99.7484817994965;804.868911643929,88.49492641740363;780.7355842466931,77.24137103531076;756.6022568494571,65.9878156532179;732.4689294522212,54.73426027112504;708.3356020549853,43.4807048890322;684.2022746577494,45.24677769104642;660.0689472605135,56.50033307313926;635.9356198632776,67.75388845523213;611.8022924660416,79.00744383732498;587.6689650688057,90.26099921941785;563.5356376715698,101.51455460151072;539.4023102743339,112.76810998360354;515.268982877098,124.02166536569635;491.13565547986207,135.27522074778915;467.00232808262615,146.52877612988198;442.86900068539023,157.78233151197477;418.7356732881543,169.03588689406757;398.8828471898227,162.37996874609684;383.31052239039536,140.7799062382905;384.4061623997137,119.17984373048412;399.978487199141,112.82002083593545;415.5508119985683,134.4200833437418;431.1231367979956,156.02014585154816;440.077852897979,171.3044074363179;415.9445255007431,160.05085205422506;391.8111981035072,148.79729667213226;384.66444246574537,137.54374129003946;408.7977698629813,126.29018590794664;432.9310972602172,115.03663052585382;415.26889383563673,105.62;391.1355664384008,116.8735553820928;384.66444246574537,128.1271107641856;408.7977698629813,139.38066614627843;432.9310972602172,150.63422152837123;457.0644246574531,161.88777691046405;481.19775205468903,173.14133229255685;473.1533095889437,165.67762974527147;449.0199821917078,154.42407436317865;424.8866547944719,143.17051898108585;400.753327397236,131.91696359899305;376.62000000000006,120.66340821690024;354.61999999999995,109.40985283480742;378.75332739723586,111.2467776910464;402.8866547944718,122.50033307313922;427.0199821917077,133.75388845523202;451.1533095889436,145.00744383732484;475.28663698617953,156.26099921941764;499.41996438341545,167.51455460151044;515.5088493149061,171.3044074363179;491.37552191767014,160.05085205422506;467.2421945204342,148.79729667213226;443.1088671231983,137.54374129003946;418.9755397259624,126.29018590794664;394.8422123287265,115.03663052585382;370.70888493149056,105.62;362.66444246574525,116.8735553820928;386.79776986298117,112.87762974527146;410.9310972602171,101.62407436317864;435.064424657453,90.37051898108578;459.1977520546889,79.11696359899291;483.33107945192484,67.86340821690004;507.46440684916075,56.60985283480718;531.5977342463967,45.356297452714344;555.7310616436326,34.1027420706215;579.8643890408686,22.849186688528647;603.9977164381045,27.122370254728565;628.1310438353404,38.37592563682142;652.2643712325763,49.629481018914255;676.3976986298122,60.883036401007104;700.5310260270481,72.13659178309997;724.6643534242841,83.39014716519284;739.3577787671273,94.64370254728571;715.2244513698914,105.89725792937855;691.0911239726555,117.15081331147137;666.9577965754196,128.40436869356418;642.8244691781837,139.65792407565698;618.6911417809478,150.9114794577498;594.5578143837118,162.1650348398426;570.4244869864759,173.18;549.0175906768807,157.3431824412149;527.6106943672855,141.5063648824298;506.2037980576903,125.6695473236447;484.7969017480951,109.83272976485958;463.3900054384999,93.99591220607451;442.62000000000006,78.15909464728946;464.02689630959526,62.322277088504414;485.43379261919046,46.485459529719364;506.84068892878565,30.64864197093432;528.2475852383809,22.259469593130845;549.654481547976,38.096287151915895;571.0613778575713,53.933104710700945;592.4682741671666,69.76992226948599;613.8751704767617,85.60673982827105;635.282066786357,101.44355738705609;656.6889630959522,117.2803749458412;678.0958594055473,133.1171925046263;699.5027557151426,148.9540100634114;720.9096520247374,164.79082762219653;727.1364737653886,169.42881487263574;703.0031463681527,158.17525949054294;678.8698189709168,146.92170410845011;654.7364915736808,135.66814872635732;630.6031641764449,124.4145933442645;606.469836779209,113.16103796217169;582.3365093819731,101.90748258007888;558.2031819847372,90.65392719798601;534.0698545875013,79.40037181589314;509.93652719026534,68.14681643380027;485.8031997930294,56.89326105170741;461.6698723957935,45.63970566961457;437.5365449985576,34.38615028752173;413.40321760132167,23.132594905428878;389.26989020408575,27.122370254728565;365.13656280684984,28.628814872635715;341.00323540961404,21.49559256368214;316.86990801237835,32.74914794577499;292.73658061514266,44.002703327867835;268.60325321790697,55.256258709960676;244.4699258206713,66.50981409205355;220.33659842343562,77.7633694741464;196.20327102619996,89.01692485623927;172.06994362896427,100.27048023833214;147.93661623172858,111.52403562042497;123.8032888344929,122.77759100251777;99.66996143725721,134.03114638461057;75.53663404002154,145.2847017667034;51.40330664278585,156.5382571487962;27.269979245550147,167.79181253088902;4.62,179.04536791298182;28.7533273972357,190.29892329507462;19.318617049425484,155.53591401600536;4.62,134.36301083521175;20.7683178968194,113.19010765441818;36.916635793638804,92.01720447362459;53.06495369045822,70.844301292831;69.21327158727765,49.67139811203741;85.36158948409708,28.49849493124379;101.50990738091646,30.206451590396806;117.65822527773584,51.37935477119042;133.8065431745552,72.55225795198402;149.95486107137458,93.72516113277761;166.10317896819396,114.8980643135712;182.25149686501334,136.07096749436477;198.39981476183272,157.24387067515838;215.36469248126613,170.46146638815415;236.41236931376974,154.15026471707904;257.4600461462734,137.83906304600396;278.507722978777,121.52786137492883;299.5553998112806,105.21665970385374;320.6030766437843,88.90545803277863;311.34821544499755,72.59425636170351;290.30053861249394,56.283054690628404;269.2528617799903,39.9718530195533;248.20518494748669,23.660651348478183;227.15750811498305,30.494134447383413;206.10983128247943,46.80533611845853;185.06215444997582,63.11653778953364;164.0144776174721,79.42773946060875;142.96680078496837,95.73894113168384;121.91912395246462,112.05014280275896;100.87144711996088,128.36134447383407;79.82377028745714,144.67254614490918;58.77609345495338,160.9837478159843;39.00460900375063,169.34393609578512;25.614086459052835,146.32755267049572;12.223563914355037,123.31116924520634;9.083507514899269,100.29478581991694;22.47403005959707,77.27840239462749;35.864552604294865,54.26201896933805;49.255075148992674,31.245635544048607;62.64559769369047,27.29212780842981;76.03612023838826,50.30851123371925;89.42664278308608,73.32489465900869;102.81716532778387,96.34127808429814;116.20768787248167,119.35766150958754;129.59821041717947,142.3740449348769;142.98873296187728,165.3904283601663;161.36870990529783,166.79780447759458;184.73814124744118,154.03341343278376;208.1075725895845,141.26902238797294;231.4770039317278,128.5046313431621;254.84643527387115,115.74024029835127;278.21586661601447,102.97584925354043;301.5852979581578,90.2114582087296;324.9547293003011,77.44706716391877;347.38,64.68267611910794;324.01056865785665,70.12959402987389;300.6411373157133,82.89398507468472;277.27170597357,95.65837611949556;253.90227463142668,108.42276716430638;230.53284328928336,121.18715820911721;207.16341194714005,133.95154925392805;183.79398060499673,146.71594029873887;160.42454926285342,159.48033134354972;137.05511792071007,172.24472238836054;149.4964074419066,158.16229314992137;169.0998411357711,140.14104492982702;188.70327482963566,122.11979670973265;208.30670852350028,104.09854848963829;227.9101422173649,86.07730026954394;247.5135759112295,68.05605204944958;267.11700960509415,50.03480382935521;286.72044329895874,32.01355560926085;306.3238769928234,22.62354137001573;325.927310686688,40.64478959011009;345.5307443805526,58.66603781020445;331.04380525511283,76.68728603029882;311.4403715612482,94.70853425039317;291.83693786738354,112.72978247048755;272.23350417351895,130.7510306905819;252.63007047965434,148.77227891067628;233.02663678578972,166.79352713077063;235.1735576626258,167.30675076757862;259.0708331101626,155.56025230273585;282.9681085576994,143.8137538378931;306.8653840052362,132.06725537305033;321.3971207587438,120.32075690820756;297.4998453112071,108.5742584433648;273.6025698636703,96.82775997852202;249.70529441613348,85.08126151367927;225.80801896859668,73.33476304883649;201.91074352105989,61.588264583993734;178.0134680735231,49.84176611915094;154.11619262598632,38.095267654308145;130.21891717844952,26.34876918946535;106.32164173091272,23.53549948828093;82.42436628337593,35.28199795312373;58.52709083583913,47.02849641796652;34.62981538830235,58.77499488280932;10.732539940765559,70.52149334765208;20.55151696502452,82.26799181249484;44.44879241256131,94.01449027733761;68.3460678600981,105.76098874218039;92.24334330763489,117.50748720702315;116.14061875517167,129.2539856718659;140.03789420270846,141.00048413670868;163.93516965024526,152.74698260155145;187.83244509778206,164.49348106639422;211.54932716118483,170.8915043330831;234.36424230391748,157.16053033158158;257.17915744665015,143.4295563300801;279.9940725893828,129.6985823285786;302.8089877321155,115.96760832707707;325.62390287484817,102.23663432557557;348.43881801758084,88.50566032407406;371.2537331603133,90.48548700075075;394.06864830304573,104.21646100225226;416.8835634457781,117.94743500375377;439.69847858851057,131.67840900525528;462.513393731243,145.40938300675677;485.32830887397546,159.14035700825826;508.1432240167079,172.87133100975979;531.4091273136445,162.5226945553157;554.7652282414219,149.7339280216945;578.1213291691994,136.94516148807332;601.4774300969768,124.15639495445211;624.8335310247542,111.36762842083093;648.1896319525316,98.57886188720974;671.5457328803091,85.79009535358855;694.9018338080865,73.00132881996737;718.2579347358643,60.21256228634617;741.6140356636422,47.423795752724985;764.9701365914201,34.6350292191038;788.326237519198,21.846262685482607;811.6823384469759,28.145844355747457;835.0384393747538,40.93461088936865;858.3945403025317,53.723377422989834;881.7506412303096,66.51214395661103;905.1067421580875,79.30091049023221;928.4628430858654,92.0896770238534;951.8189440136433,104.8784435574746;975.1750449414212,117.66721009109578;973.701949536111,111.85415564425254;950.3458486083331,99.06538911063136;926.9897476805552,86.27662257701016;903.6336467527773,73.48785604338897;880.2775458249994,60.69908950976779;856.9214448972215,47.910322976146595;833.5653439694436,35.12155644252541;810.2092430416657,22.332789908904218;786.8531421138878,28.145844355747457;763.4970411861099,40.93461088936865;740.140940258332,53.723377422989834;716.7848393305541,66.51214395661103;693.4287384027764,79.30091049023221;670.072637474999,92.0896770238534;646.7165365472216,104.8784435574746;623.3604356194442,117.66721009109578;600.0043346916667,130.45597662471698;576.6482337638893,143.24474315833817;553.2921328361118,156.03350969195935;529.9360319083344,168.82227622558054;522.4097404222281,169.42881487263574;546.543067819464,158.17525949054294;570.6763952166999,146.92170410845011;594.8097226139358,135.66814872635732;618.9430500111717,124.4145933442645;643.0763774084077,113.16103796217169;667.2097048056436,101.90748258007888;691.3430322028795,90.65392719798601;715.4763596001153,79.40037181589314;739.6096869973512,68.14681643380027;763.7430143945871,56.89326105170741;787.876341791823,45.63970566961457;812.009669189059,34.38615028752173;836.1429965862949,23.132594905428892;860.2763239835308,27.122370254728565;884.4096513807667,38.37592563682141;889.3355575342547,49.62948101891424;865.2022301370188,60.88303640100708;841.0689027397829,72.13659178309996;816.9355753425469,83.39014716519281;792.802247945311,94.64370254728568;768.6689205480751,105.89725792937854;744.5355931508392,117.15081331147135;720.4022657536033,128.40436869356415;696.2689383563674,139.65792407565698;672.1356109591314,150.91147945774978;648.0022835618955,162.16503483984258;623.8689561646596,173.4185902219354;631.9133986304049,165.67762974527147;656.0467260276408,154.42407436317865;680.1800534248767,143.17051898108585;704.3133808221127,131.91696359899305;728.4467082193486,120.66340821690024;752.5800356165845,109.40985283480742;776.7133630138204,98.15629745271458;800.8466904110563,86.90274207062171;824.9800178082922,75.64918668852886;849.1133452055282,64.39563130643597;873.2466726027641,53.14207592434313;897.38,41.88852054225029;921.5133273972359,30.634965160157453;945.6466547944718,19.62;969.7799821917077,30.873555382092842;993.9133095889437,42.12711076418568;1018.0466369861796,53.38066614627852;1017.313336301382,45.0020371815893;993.1800089041461,33.74848179949646;969.0466815069102,22.494926417403622;944.9133541096743,27.122370254728565;920.7800267124384,38.37592563682141;896.6466993152025,49.62948101891424;872.5133719179665,60.88303640100708;848.3800445207306,72.13659178309996;824.2467171234947,83.39014716519281;800.1133897262588,94.64370254728568;775.9800623290229,105.89725792937854;751.846734931787,117.15081331147135;727.713407534551,128.40436869356415;703.5800801373151,139.65792407565698;679.4467527400792,150.91147945774978;655.3134253428433,162.16503483984258;631.1800979456074,173.4185902219354;639.2245404113527,165.67762974527147;663.3578678085886,154.42407436317865;687.4911952058245,143.17051898108585;711.6245226030604,131.91696359899305;735.7578500002963,120.66340821690024;759.8911773975323,109.40985283480742;784.0245047947682,98.15629745271458;808.1578321920041,86.90274207062171;832.29115958924,75.64918668852886;856.4244869864759,64.39563130643597;880.5578143837118,53.14207592434313;904.6911417809478,41.88852054225029;928.8244691781837,30.634965160157453;952.9577965754196,19.62;977.0911239726555,30.873555382092842;1001.2244513698914,42.12711076418568;1025.3577787671272,53.38066614627852;1049.4911061643631,46.87762974527144;1073.624433561599,35.62407436317861;1097.757760958835,24.370518981085763;1121.891088356071,25.246777691046425;1146.0244157533068,36.50033307313926;1153.3355575342546,47.7538884552321;1129.2022301370187,59.00744383732494;1105.0689027397827,70.26099921941781;1080.9355753425468,81.51455460151068;1056.802247945311,92.76810998360354;1032.668920548075,104.0216653656964;1008.5355931508392,115.2752207477892;996.6422212328727,126.52877612988202;1020.7755486301086,137.78233151197483;1044.9088760273444,149.03588689406763;1069.0422034245803,160.28944227616046;1093.1755308218162,171.54299765825326;1099.8713654681428,151.15150551914238;1103.0797015642872,124.71731214211319;1106.2880376604319,98.283118765084;1109.4963737565763,71.84892538805477;1112.704709852721,45.41473201102553;1115.9130459488654,19.62;1119.12138204501,46.05419337702923;1122.3297181411544,72.48838675405845;1125.538054237299,98.92258013108768;1128.7463903334435,125.35677350811687;1131.9547264295882,151.79096688514605;1137.3921349873362,169.70760205168156;1153.974905853102,148.87321436177083;1153.088614567117,128.0388266718601;1136.505843701351,107.20443898194938;1119.9230728355851,86.37005129203871;1103.3403019698192,65.53566360212804;1086.7575311040532,44.701275912217355;1070.1747602382875,23.86688822230666;1053.5919893725215,33.5095917932738;1037.0092185067556,54.34397948318449;1020.4264476409896,37.018010258407756;1003.8436767752237,19.62;987.2609059094577,40.45438768991069;970.6781350436919,61.28877537982139;984.4389757214716,82.12316306973206;1001.0217465872374,102.95755075964271;1017.6045174530034,123.79193844955344;1034.1872883187693,144.62632613946417;1050.7700591845353,165.4607138293749;1053.37727705605,161.14026415845075;1042.0089419333135,137.06079247535223;1030.6406068105769,112.98132079225373;1019.2722716878404,88.90184910915518;1007.9039365651039,64.82237742605662;996.5356014423674,40.742905742958044;985.1672663196309,19.62;973.7989311968944,43.699471683098565;962.4305960741578,42.340264158450715;951.0622609514214,19.62;939.6939258286849,43.699471683098565;928.3255907059483,42.340264158450715;916.9572555832118,19.62;905.5889204604753,43.699471683098565;894.2205853377388,67.77894336619714;882.8522502150023,91.8584150492957;871.4839150922658,115.93788673239423;860.1155799695293,140.01735841549277;848.7472448467928,164.09683009859125;831.0623249961383,167.41398365496707;807.0608204175659,155.88195096490116;783.0593158389934,144.34991827483526;759.057811260421,132.81788558476936;735.0563066818485,121.28585289470345;711.0548021032761,109.75382020463755;687.0532975247032,98.22178751457163;663.0517929461303,86.68975482450567;639.0502883675573,75.15772213443971;615.0487837889845,63.62568944437375;591.0472792104115,52.09365675430781;567.0457746318386,40.56162406424188;543.0442700532657,29.02959137417595;519.0427654746927,21.542005448344323;495.0412608961198,33.07403813841026;471.0397563175469,44.606070828476184;447.038251738974,56.13810351854212;458.621003052382,67.67013620860806;482.6225076309549,79.20216889867402;506.62401220952785,90.73420158873998;530.6255167881008,102.26623427880594;554.6270213666737,113.79826696887186;578.6285259452466,125.33029965893775;602.6300305238195,136.86233234900365;626.6315351023924,148.39436503906956;650.6330396809653,159.92639772913546;674.6345442595383,171.45843041920136;674.5686328502068,167.5532223089536;650.4353054529709,156.2996669268608;626.3019780557349,145.046111544768;602.168650658499,133.79255616267517;578.0353232612631,122.53900078058237;553.9019958640272,111.28544539848956;529.7686684667913,100.03189001639673;505.63534106955535,88.77833463430386;481.50201367231944,77.52477925221099;457.3686862750835,66.27122387011812;433.2353588778476,55.01766848802527;409.1020314806117,43.76411310593243;384.96870408337577,32.5105577238396;360.83537668613985,21.25700234174675;336.7020492889041,28.997962818410702;312.5687218916684,40.25151820050354;288.4353944944327,51.50507358259638;264.30206709719704,62.75862896468923;240.16873969996135,74.0121843467821;216.0354123027257,85.26573972887496;191.90208490549,96.51929511096783;167.7687575082543,107.77285049306067;143.63543011101865,119.02640587515349;119.50210271378296,130.27996125724627;95.36877531654727,141.5335166393391;71.23544791931158,152.7870720214319;47.10212052207591,164.04062740352472;22.968793124840225,175.29418278561752;8.642221232872615,186.54773816771035;32.775548630108304,197.8012935498032;599.0888849314906,137.29762974527148;623.2222123287265,126.04407436317865;647.3555397259624,114.79051898108585;671.4888671231984,103.53696359899304;695.6221945204343,92.28340821690017;719.7555219176702,81.0298528348073;743.8888493149061,69.77629745271443;768.022176712142,58.522742070621575;792.155504109378,47.269186688528734;816.2888315066139,36.01563130643589;840.4221589038498,24.76207592434306;864.5554863010857,25.246777691046425;888.6888136983216,36.50033307313926;912.8221410955575,47.7538884552321;936.9554684927934,59.00744383732494;961.0887958900294,70.26099921941781;985.2221232872653,81.51455460151068;1009.3554506845012,92.76810998360354;1033.488778081737,104.0216653656964;1057.622105478973,115.2752207477892;1081.755432876209,126.52877612988202;1105.8887602734449,137.78233151197483;1130.0220876706808,149.03588689406763;1154.1554150679167,160.28944227616046;1145.2911150685093,171.54299765825326;1121.1577876712734,182.79655304034605;1097.0244602740374,194.05010842243888;574.9555575342547,141.04881487263575;550.8222301370188,129.79525949054295;526.6889027397829,118.54170410845012;502.55557534254694,107.2881487263573;478.422247945311,96.03459334426447;454.2889205480751,84.7810379621716;430.1555931508392,73.52748258007873;406.0222657536033,62.273927197985856;414.7088849314907,51.020371815893014;438.8422123287266,39.76681643380017;462.9755397259625,28.51326105170734;487.1088671231984,21.49559256368214;511.24219452043434,32.74914794577498;535.3755219176702,44.00270332786782;559.5088493149061,55.25625870996066;583.642176712142,66.50981409205352;607.775504109378,77.76336947414639;631.9088315066139,89.01692485623926;656.0421589038498,100.27048023833213;680.1754863010857,111.52403562042494;704.3088136983216,122.77759100251775;728.4421410955575,134.03114638461057;752.5754684927934,145.28470176670336;776.7087958900294,156.5382571487962;800.8421232872653,167.791812530889;816.9310082187559,171.3044074363179;792.79768082152,160.05085205422506;768.6643534242841,148.79729667213226;744.5310260270481,137.54374129003946;720.3976986298122,126.29018590794664;696.2643712325763,115.03663052585382;672.1310438353404,103.78307514376101;647.9977164381045,92.52951976166815;623.8643890408686,81.27596437957529;599.7310616436326,70.02240899748242;575.5977342463967,58.76885361538955;551.4644068491608,47.51529823329671;527.3310794519249,36.26174285120388;503.1977520546889,25.008187469111036;479.064424657453,25.246777691046425;454.9310972602171,36.50033307313926;430.79776986298117,47.7538884552321;406.66444246574525,59.00744383732494;382.53111506850934,70.26099921941781;392.7088849314907,81.51455460151068;416.8422123287266,92.76810998360354;440.9755397259625,104.0216653656964;465.1088671231984,115.2752207477892;489.24219452043434,126.52877612988202;513.3755219176702,137.78233151197483;537.5088493149061,149.03588689406763;561.642176712142,160.28944227616046;585.775504109378,171.54299765825326;608.4223539291024,161.1165847381598;630.7719082333247,146.6404864239515;653.1214625375468,132.16438810974324;675.4710168417689,117.68828979553497;697.8205711459912,103.2121914813267;720.1701254502129,88.73609316711843;742.5196797544347,74.25999485291015;764.8692340586564,59.783896538701875;787.2187883628781,45.307798224493574;809.5683426670997,30.831699910285273;831.9178969713214,22.03268305236805;854.2674512755432,36.50878136657635;876.6170055797649,50.98487968078465;898.9665598839865,65.46097799499293;921.3161141882083,79.93707630920122;943.66566849243,94.41317462340949;966.0152227966516,108.88927293761776;988.3647771008733,117.96731694763196;1010.714331405095,103.49121863342368;1033.0638857093168,89.01512031921541;1055.4134400135385,74.53902200500714;1077.76299431776,60.06292369079887;1100.112548621982,45.58682537659057;1122.4621029262034,31.110727062382264;1144.8116572304252,22.03268305236805;1157.6550742826298,36.50878136657635;1135.305519978408,50.98487968078465;1112.9559656741862,65.46097799499293;1090.6064113699647,79.93707630920122;1068.256857065743,94.41317462340949;1045.9073027615211,108.88927293761776;1023.5577484572996,123.36537125182603;1001.2081941530778,137.8414695660343;1003.7947771521108,152.31756788024256;1026.1443314563326,166.79366619445085;1047.759410197068,164.917730170313;1068.6400133743177,148.393190510939;1089.5206165515674,131.868650851565;1110.401219728817,115.34411119219102;1131.2818229060665,98.81957153281702;1152.1624260833162,82.29503187344304;1150.9396984113753,65.77049221406904;1130.0590952341256,49.24595255469504;1109.178492056876,32.72141289532104;1088.2978888796263,22.374089943229;1067.4172857023768,38.898629602602995;1046.5366825251272,55.42316926197699;1025.6560793478775,71.94770892135098;1004.7754761706279,88.47224858072498;983.8948729933783,104.99678824009897;963.0142698161287,121.52132789947295;942.133666638879,138.04586755884696;921.2530634616295,154.57040721822094;900.3724602843798,171.09494687759494;877.5248153919048,162.34944123659432;854.2837621563847,149.3527707205075;831.0427089208646,136.35610020442067;807.8016556853445,123.35942968833385;784.5606024498244,110.36275917224701;761.3195492143043,97.36608865616019;738.0784959787842,84.36941814007336;714.8374427432641,71.37274762398653;691.596389507744,58.37607710789971;668.3553362722239,45.379406591812916;645.1142830367038,32.382736075726115;621.8732298011837,19.62;598.6321765656636,32.6166705160868;575.3911233301435,45.613341032173594;552.1500700946234,58.610011548260395;528.9090168591033,71.60668206434721;505.66796362358326,84.60335258043405;482.42691038806316,97.60002309652087;459.18585715254306,110.59669361260768;435.94480391702297,123.59336412869452;412.70375068150287,136.59003464478133;389.46269744598277,149.58670516086818;366.22164421046267,162.583375676955;342.9805909749426,175.58004619304182;322.4144221783062,158.55953891158697;302.3832302694466,141.0149856054913;282.35203836058696,123.47043229939564;262.32084645172733,105.92587899329999;242.2896545428677,88.38132568720428;222.2584626340081,70.83677238110857;202.2272707251485,53.292219075012845;182.19607881628886,35.74766576891713;162.16488690742923,19.62;142.13369499856964,37.16455330609571;122.10250308971001,54.70910661219143;102.07131118085039,72.25365991828714;82.04011927199078,89.79821322438285;62.00892736313115,107.34276653047856;41.97773545427153,124.88731983657422;21.94654354541188,142.43187314266987;4.62,159.97642644876552;18.066425692877253,170.15376894017075;7.866234231172453,151.99638258119526;27.343639618207174,133.83899622221978;46.8210450052419,115.68160986324429;66.29845039227664,97.5242235042688;85.77585577931136,79.36683714529332;105.25326116634608,61.20945078631782;124.73066655338081,43.05206442734233;144.20807194041555,24.89467806836684;163.68547732745026,31.72492423931699;183.162882714485,49.882310598292484;202.64028810151973,68.03969695726798;222.11769348855444,86.19708331624346;241.59509887558917,104.35446967521895;261.0725042626239,122.51185603419444;280.5499096496586,140.66924239316995;300.0273150366934,158.8266287521454;317.3845538995227,168.8872057316432;324.14096014132514,143.13044012150237;330.89736638312763,117.37367451136153;337.65377262493007,91.61690890122073;344.4101788667325,65.86014329107995;344.0017968790988,40.10337768093915;337.24539063729634,23.912794268356798;330.48898439549384,49.66955987849761;323.7325781536914,75.4263254886384;316.97617191188897,101.18309109877917;310.21976567008653,126.93985670892;303.4633594282841,152.69662231906085;299.9029084495178,169.25422916915142;312.3222337859321,145.69960418405995;324.7415591223464,122.14497919896849;337.1608844587608,98.590354213877;349.5802097951751,75.03572922878553;361.9995351315894,69.47154166169716;374.41886046800374,93.02616664678864;386.8381858044181,116.58079163188012;399.25751114083243,140.13541661697158;411.67683647724675,163.69004160206305;429.8492272834032,167.3355038285993;453.7746835593017,155.64651148579787;477.7001398352003,143.95751914299643;501.62559611109884,132.26852680019502;525.5510523869973,120.57953445739359;549.4765086628959,108.89054211459217;573.4019649387944,97.20154977179071;597.327421214693,85.51255742898921;621.2528774905916,73.82356508618773;645.17833376649,62.134572743386244;669.1037900423886,50.44558040058479;693.0292463182872,38.75658805778333;716.9547025941856,27.067595714981856;740.8801588700842,23.51633078093382;764.8056151459828,35.20532312373529;788.7310714218813,46.89431546653675;812.6565276977799,58.58330780933821;836.5819839736783,70.27230015213969;860.5074402495769,81.96129249494118;884.4328965254755,93.65028483774266;908.3583528013739,105.33927718054413;932.2838090772725,117.02826952334556;956.2092653531711,128.717261866147;980.1347216290696,140.4062542089484;1004.0601779049682,152.09524655174982;1027.9856341808668,163.78423889455127;1051.9110904567651,175.4732312373527;1075.8365467326637,187.16222358015412;1099.93522894301,163.80203718158933;1124.068556340246,152.54848179949653;1148.201883737482,141.2949264174037;1153.3355575342546,130.0413710353109;1129.2022301370187,118.7878156532181;1105.0689027397827,107.53426027112529;1080.9355753425468,96.28070488903244;1056.802247945311,85.02714950693957;1032.668920548075,73.77359412484671;1008.5355931508392,62.52003874275383;984.4022657536033,51.26648336066099;960.2689383563674,40.01292797856816;936.1356109591314,28.759372596475316;912.0022835618955,21.49559256368214;887.8689561646596,32.74914794577498;863.7356287674237,44.00270332786782;839.6023013701878,55.25625870996066;815.4689739729519,66.50981409205352;791.3356465757159,77.76336947414639;767.20231917848,89.01692485623926;743.0689917812441,100.27048023833213;718.9356643840082,111.52403562042494;694.8023369867723,122.77759100251775;670.6690095895364,134.03114638461057;646.5356821923004,145.28470176670336;622.4023547950645,156.5382571487962;598.2690273978286,167.791812530889;582.180142466338,171.3044074363179;606.3134698635739,160.05085205422506;630.4467972608098,148.79729667213226;654.5801246580457,137.54374129003946;678.7134520552817,126.29018590794664;702.8467794525176,115.03663052585382;726.9801068497535,103.78307514376101;751.1134342469894,92.52951976166815;775.2467616442253,81.27596437957529;799.3800890414612,70.02240899748242;823.5134164386972,58.76885361538955;847.6467438359331,47.51529823329671;871.780071233169,36.26174285120388;895.9133986304049,25.008187469111036;920.0467260276408,25.246777691046425;944.1800534248767,36.50033307313926;968.3133808221127,47.7538884552321;992.4467082193486,59.00744383732494;1016.5800356165845,70.26099921941781;1040.7133630138203,81.51455460151068;1064.8466904110562,92.76810998360354;1088.9800178082921,104.0216653656964;1113.113345205528,115.2752207477892;1137.246672602764,126.52877612988202;1161.3799999999999,137.78233151197483;1137.246672602764,149.03588689406763;1113.113345205528,160.28944227616046;1088.9800178082921,171.54299765825326;1083.6370434235462,151.0291898818668;1082.052139641298,124.44821774010695;1080.4672358590499,97.86724559834711;1078.8823320768017,71.28627345658725;1077.2974282945536,44.70530131482741;1075.7125245123057,19.62;1074.1276207300575,46.200972141759834;1072.5427169478094,72.78194428351969;1070.9578131655612,99.36291642527954;1069.372909383313,125.94388856703937;1067.788005601065,152.52486070879922;1065.0208222539075,168.98429376608877;1056.3422410822038,143.81005636262125;1047.6636599105,118.63581895915377;1038.9850787387961,93.46158155568628;1030.3064975670923,68.2873441522188;1021.6279163953885,43.11310674875129;1012.9493352236848,19.62;1004.2707540519809,44.794237403467484;995.5921728802772,69.96847480693498;986.9135917085733,95.14271221040246;978.2350105368696,120.31694961386995;969.5564293651657,145.49118701733744;960.877848193462,170.66542442080495;940.7486697404088,161.2067926053795;918.3293718310856,146.83894373183486;912.0930993031077,132.47109485829026"/>
+	</circle><rect id="paddle" x="0" y="177.8" width="152" height="11" rx="3" fill="#ffffff">
+		<animateTransform attributeName="transform" type="translate"
+			calcMode="linear"
+			dur="157000ms" repeatCount="indefinite"
+			keyTimes="0;0.0025;0.0032;0.0038;0.0045;0.0064;0.007;0.0076;0.0083;0.0089;0.0096;0.0102;0.0121;0.0127;0.0134;0.014;0.0147;0.0153;0.0159;0.0204;0.021;0.0217;0.0223;0.0229;0.0236;0.0242;0.0249;0.03;0.0306;0.0312;0.0319;0.0325;0.0382;0.0389;0.0395;0.0402;0.0408;0.0414;0.0421;0.0427;0.0433;0.0523;0.0529;0.0535;0.0542;0.0548;0.0554;0.0561;0.0605;0.0612;0.0618;0.0625;0.0631;0.0637;0.065;0.0656;0.0663;0.0669;0.0676;0.072;0.0727;0.0733;0.0739;0.0746;0.0752;0.0758;0.0765;0.0771;0.0778;0.0784;0.0822;0.0829;0.0873;0.088;0.0886;0.0892;0.0899;0.0905;0.0911;0.0918;0.0924;0.0937;0.0943;0.095;0.1001;0.1007;0.1013;0.102;0.1026;0.1033;0.1039;0.1045;0.1077;0.1083;0.109;0.1154;0.116;0.1166;0.1173;0.1179;0.1211;0.1217;0.1224;0.123;0.1236;0.1243;0.1326;0.1332;0.1338;0.1345;0.1351;0.1358;0.1364;0.137;0.1377;0.1383;0.1389;0.1466;0.1472;0.1479;0.1485;0.1491;0.1498;0.1504;0.1523;0.153;0.1536;0.1542;0.1555;0.1562;0.1568;0.1574;0.1581;0.1663;0.167;0.1683;0.1689;0.1695;0.1702;0.1708;0.1714;0.1721;0.1727;0.1734;0.174;0.1746;0.1753;0.1785;0.1791;0.1797;0.1804;0.1836;0.1842;0.1874;0.188;0.1887;0.1893;0.1899;0.1906;0.1912;0.1918;0.1938;0.1944;0.195;0.1969;0.1976;0.1982;0.202;0.2027;0.2033;0.204;0.2046;0.2078;0.2084;0.2091;0.2097;0.2103;0.211;0.2116;0.2129;0.2135;0.2141;0.2154;0.2161;0.2186;0.2192;0.2199;0.2212;0.2218;0.2224;0.2231;0.2275;0.2282;0.2288;0.2294;0.2409;0.2416;0.2422;0.2428;0.2435;0.2441;0.2447;0.2454;0.246;0.2467;0.2473;0.2479;0.2486;0.2492;0.2524;0.253;0.2537;0.2543;0.2581;0.2588;0.26;0.2607;0.2626;0.2632;0.2658;0.2664;0.267;0.2677;0.269;0.2696;0.2702;0.2709;0.2798;0.2804;0.2811;0.283;0.2836;0.2849;0.2855;0.2862;0.2868;0.2874;0.2881;0.297;0.2976;0.2983;0.2989;0.2996;0.3002;0.3008;0.3015;0.3021;0.3027;0.3034;0.304;0.3047;0.3053;0.3059;0.3066;0.3072;0.3085;0.3091;0.3136;0.3142;0.3149;0.3155;0.3161;0.3206;0.3212;0.3219;0.3276;0.3282;0.3289;0.3295;0.3301;0.3308;0.3321;0.3327;0.3333;0.334;0.341;0.3416;0.3423;0.3429;0.3435;0.3442;0.3448;0.3454;0.3461;0.3467;0.3474;0.348;0.3486;0.3563;0.3569;0.3582;0.3588;0.3595;0.3601;0.3607;0.3614;0.362;0.3627;0.3633;0.3639;0.3646;0.3652;0.3658;0.3665;0.3671;0.3678;0.3767;0.3773;0.3779;0.3786;0.3792;0.3799;0.3805;0.3811;0.3818;0.3824;0.383;0.3837;0.3843;0.385;0.3856;0.3945;0.3952;0.3958;0.3964;0.3977;0.3983;0.3996;0.4003;0.4009;0.4015;0.4022;0.4028;0.4034;0.4117;0.4124;0.413;0.4136;0.4143;0.4149;0.4156;0.4162;0.4168;0.4175;0.4181;0.4187;0.4194;0.42;0.4207;0.4296;0.4302;0.4308;0.4315;0.4321;0.4328;0.4334;0.434;0.4347;0.4353;0.4359;0.4366;0.4372;0.4379;0.4385;0.4474;0.4481;0.4487;0.4493;0.45;0.4506;0.4538;0.4544;0.4551;0.4557;0.4563;0.457;0.4576;0.4583;0.4589;0.4595;0.4602;0.4608;0.4614;0.4621;0.4627;0.4716;0.4723;0.4729;0.4736;0.4742;0.4748;0.4755;0.4761;0.4767;0.4774;0.4818;0.4825;0.4831;0.4837;0.4844;0.485;0.4857;0.4863;0.4869;0.4876;0.4882;0.4888;0.4895;0.4914;0.492;0.4927;0.4971;0.4978;0.4984;0.499;0.4997;0.5003;0.501;0.5016;0.5054;0.5061;0.5067;0.5073;0.508;0.5086;0.5131;0.5137;0.5143;0.5201;0.5207;0.5214;0.522;0.5226;0.5233;0.5239;0.5245;0.5252;0.5258;0.5264;0.5271;0.5347;0.5354;0.536;0.5366;0.5373;0.5379;0.55;0.5507;0.5513;0.5519;0.5526;0.5532;0.5539;0.5545;0.5551;0.5558;0.5564;0.557;0.5577;0.5583;0.559;0.5596;0.5602;0.5609;0.5615;0.566;0.5666;0.5672;0.5768;0.5774;0.5781;0.608;0.6087;0.6093;0.6099;0.6106;0.6112;0.6119;0.6221;0.6227;0.6252;0.6259;0.6284;0.6291;0.6348;0.6354;0.6361;0.6367;0.6373;0.638;0.6386;0.6393;0.6469;0.6475;0.6482;0.6488;0.6495;0.6501;0.6507;0.6514;0.652;0.6571;0.6577;0.6584;0.659;0.6597;0.6603;0.6609;0.6616;0.6622;0.6628;0.6737;0.6743;0.675;0.6756;0.6769;0.6775;0.6788;0.6794;0.6801;0.6807;0.6813;0.682;0.6909;0.6915;0.6922;0.6928;0.6934;0.6953;0.696;0.6966;0.6973;0.6979;0.6985;0.6992;0.7004;0.7011;0.7017;0.7024;0.703;0.7036;0.7126;0.7132;0.7138;0.7145;0.7151;0.717;0.7177;0.7183;0.7189;0.7196;0.7202;0.7208;0.7228;0.7234;0.724;0.7247;0.7253;0.738;0.7387;0.7393;0.74;0.7406;0.7412;0.7419;0.7425;0.7431;0.7438;0.7444;0.7489;0.7495;0.7502;0.7508;0.7514;0.7521;0.7527;0.7533;0.754;0.7553;0.7559;0.7565;0.7655;0.7661;0.7667;0.7674;0.768;0.7686;0.7693;0.7712;0.7718;0.7725;0.7731;0.7833;0.7839;0.7846;0.7852;0.7859;0.7865;0.7871;0.7878;0.7884;0.789;0.7897;0.7903;0.7909;0.7916;0.7922;0.7929;0.7935;0.8005;0.8011;0.8018;0.8024;0.8031;0.8037;0.8043;0.805;0.8056;0.8062;0.8069;0.8075;0.8082;0.8088;0.8094;0.8101;0.8107;0.8177;0.8184;0.819;0.8196;0.8215;0.8222;0.8228;0.8235;0.8247;0.8254;0.826;0.8266;0.8356;0.8362;0.8368;0.8375;0.8381;0.8388;0.8394;0.84;0.8407;0.8413;0.8419;0.8426;0.8432;0.8438;0.8509;0.8515;0.8521;0.8528;0.8534;0.854;0.8547;0.8553;0.8598;0.8604;0.8611;0.8617;0.8623;0.863;0.8636;0.8649;0.8655;0.8662;0.8668;0.8725;0.8732;0.8738;0.8757;0.8764;0.8776;0.8783;0.8859;0.8866;0.8872;0.8878;0.8885;0.8891;0.8897;0.8904;0.891;0.8917;0.8923;0.8929;0.8936;0.8942;0.8993;0.8999;0.9006;0.9012;0.9018;0.9025;0.9031;0.9038;0.9044;0.9108;0.9114;0.912;0.9127;0.9133;0.914;0.9146;0.9197;0.9203;0.9216;0.9222;0.9267;0.9273;0.928;0.9286;0.9293;0.9382;0.9388;0.9395;0.9401;0.9407;0.9414;0.942;0.9426;0.9433;0.9439;0.9446;0.9452;0.9458;0.9465;0.9471;0.9477;0.956;0.9567;0.9573;0.9579;0.9586;0.9592;0.9598;0.9605;0.9611;0.9618;0.9624;0.963;0.9637;0.9643;0.9649;0.9739;0.9745;0.9751;0.9758;0.9764;0.9771;0.9777;0.9783;0.979;0.9796;0.9802;0.9809;0.9815;0.9822;0.9828;0.9936;0.9943;0.9949;0.9955;0.9962;0.9968;0.9975;1"
+			values="506,0;506,0;550,0;594,0;638,0;638,0;594,0;550,0;506,0;462,0;462,0;418,0;418,0;462,0;506,0;550,0;594,0;638,0;675.4492271820886,0;675.4492271820886,0;631.4492271820886,0;587.4492271820886,0;543.4492271820886,0;499.4492271820887,0;455.4492271820887,0;411.4492271820887,0;399.2687550207597,0;399.2687550207597,0;443.2687550207597,0;487.2687550207597,0;531.2687550207597,0;559.5319059825197,0;559.5319059825197,0;515.5319059825197,0;471.5319059825197,0;427.5319059825197,0;383.5319059825197,0;339.5319059825197,0;383.5319059825197,0;427.5319059825197,0;432.28715919926634,0;432.28715919926634,0;476.28715919926634,0;520.2871591992664,0;564.2871591992664,0;608.2871591992664,0;652.2871591992664,0;696.2871591992664,0;696.2871591992664,0;652.2871591992664,0;608.2871591992664,0;564.2871591992664,0;548.6675009573487,0;548.6675009573494,0;548.6675009573494,0;504.6675009573494,0;460.6675009573494,0;416.6675009573494,0;372.6675009573494,0;372.6675009573494,0;416.6675009573494,0;460.6675009573494,0;504.6675009573494,0;509.25249348377963,0;509.25249348378026,0;509.25249348378026,0;494.67972626479377,0;518.2757887887631,0;533.7482612976655,0;533.7482612976648,0;533.7482612976648,0;489.74826129766484,0;489.74826129766484,0;445.74826129766484,0;489.74826129766484,0;533.7482612976648,0;577.7482612976648,0;621.7482612976648,0;665.7482612976648,0;709.7482612976648,0;753.7482612976648,0;753.7482612976648,0;797.7482612976648,0;753.7482612976648,0;753.7482612976648,0;709.7482612976648,0;665.7482612976648,0;665.7482612976648,0;709.7482612976648,0;753.7482612976648,0;797.7482612976648,0;800.5233855338521,0;800.5233855338521,0;756.5233855338521,0;725.910823898736,0;725.910823898736,0;681.910823898736,0;637.910823898736,0;593.910823898736,0;570.1704262962841,0;570.1704262962841,0;570.170426296283,0;570.170426296283,0;526.170426296283,0;482.1704262962831,0;438.1704262962831,0;438.1704262962831,0;482.1704262962831,0;526.170426296283,0;570.170426296283,0;614.170426296283,0;658.170426296283,0;702.170426296283,0;746.170426296283,0;790.170426296283,0;834.170426296283,0;838.1492019464212,0;838.1492019464212,0;794.1492019464212,0;750.1492019464212,0;750.1492019464212,0;733.8158834533294,0;733.8158834533294,0;733.8158834533301,0;733.8158834533301,0;733.8158834533308,0;733.8158834533308,0;733.8158834533314,0;733.8158834533314,0;733.8158834533319,0;733.8158834533319,0;733.8158834533326,0;715.1890883268081,0;715.1890883268081,0;671.1890883268081,0;671.1890883268081,0;627.1890883268081,0;627.1890883268081,0;583.1890883268081,0;539.1890883268081,0;495.1890883268081,0;451.1890883268081,0;407.1890883268081,0;363.1890883268081,0;319.1890883268081,0;275.1890883268081,0;231.18908832680808,0;231.18908832680808,0;275.1890883268081,0;306.2311676326955,0;306.23116763269496,0;306.23116763269496,0;350.23116763269496,0;350.23116763269496,0;306.23116763269496,0;262.23116763269496,0;262.23116763269496,0;218.23116763269496,0;262.23116763269496,0;306.23116763269496,0;339.9170079014791,0;339.9170079014791,0;339.91700790147854,0;339.9170079014791,0;339.9170079014791,0;295.9170079014791,0;251.91700790147908,0;251.91700790147908,0;207.91700790147908,0;163.91700790147908,0;119.91700790147908,0;82.31852015395535,0;82.31852015395535,0;126.31852015395535,0;170.31852015395535,0;214.31852015395535,0;258.3185201539553,0;258.3185201539553,0;302.3185201539553,0;302.3185201539553,0;258.3185201539553,0;227.26023858852005,0;227.26023858852005,0;224.97001621291298,0;224.97001621291298,0;268.970016212913,0;263.0589011444033,0;263.0589011444033,0;307.0589011444033,0;351.0589011444033,0;379.90108995145056,0;379.90108995145056,0;423.90108995145056,0;467.90108995145056,0;462.5812481383289,0;462.5812481383289,0;418.5812481383289,0;374.5812481383289,0;330.5812481383289,0;286.5812481383289,0;330.5812481383289,0;374.5812481383289,0;418.5812481383289,0;462.5812481383289,0;506.5812481383289,0;550.5812481383289,0;572.1662313514427,0;572.1662313514427,0;572.1662313514436,0;572.1662313514436,0;616.1662313514436,0;660.1662313514436,0;671.3877293279322,0;671.3877293279322,0;663.6582490826531,0;663.6582490826531,0;663.6582490826522,0;663.6582490826522,0;679.2891698776488,0;679.2891698776488,0;681.358137219129,0;681.358137219129,0;681.35813721913,0;681.35813721913,0;725.35813721913,0;758.9355648682103,0;758.9355648682098,0;758.9355648682098,0;714.9355648682098,0;705.6603348232215,0;705.6603348232215,0;705.6603348232222,0;705.6603348232222,0;705.6603348232228,0;705.6603348232228,0;705.6603348232234,0;705.6603348232234,0;705.660334823224,0;705.660334823224,0;661.660334823224,0;617.660334823224,0;617.660334823224,0;573.660334823224,0;529.660334823224,0;485.66033482322405,0;441.66033482322405,0;397.66033482322405,0;353.66033482322405,0;309.66033482322405,0;265.66033482322405,0;221.66033482322405,0;177.66033482322405,0;133.66033482322405,0;113.9481733308716,0;113.94817333087202,0;113.94817333087202,0;69.94817333087202,0;69.94817333087202,0;113.94817333087202,0;69.94817333087202,0;25.948173330872027,0;0,0;0,0;44,0;61.99317120261691,0;61.99317120261691,0;105.9931712026169,0;149.9931712026169,0;193.9931712026169,0;237.9931712026169,0;249.42447708890862,0;249.42447708890862,0;293.4244770889086,0;337.4244770889086,0;364.4154281339994,0;364.4154281339994,0;320.4154281339994,0;305.1186974226068,0;305.1186974226068,0;305.1186974226065,0;305.11869742260615,0;305.11869742260615,0;305.1186974226055,0;305.1186974226055,0;305.11869742260524,0;305.1186974226049,0;305.11869742260455,0;305.11869742260427,0;305.11869742260427,0;349.11869742260427,0;349.11869742260427,0;335.0940936665185,0;335.0940936665185,0;335.09409366651784,0;335.09409366651784,0;335.0940936665172,0;335.0940936665172,0;335.09409366651596,0;335.09409366651596,0;335.0940936665146,0;335.0940936665146,0;335.094093666514,0;335.09409366651334,0;335.09409366651334,0;291.09409366651334,0;266.78127435793397,0;266.78127435793397,0;310.78127435793397,0;288.2507802452884,0;288.25078024528807,0;288.2507802452878,0;288.2507802452878,0;288.2507802452875,0;288.25078024528716,0;288.25078024528716,0;288.2507802452868,0;288.25078024528653,0;288.25078024528625,0;288.2507802452859,0;288.25078024528557,0;288.2507802452853,0;288.2507802452853,0;268.13967408092515,0;268.13967408092515,0;268.1396740809245,0;268.1396740809245,0;268.1396740809239,0;268.1396740809239,0;268.13967408092327,0;268.13967408092327,0;268.13967408092265,0;268.13967408092265,0;268.1396740809223,0;268.139674080922,0;268.139674080922,0;312.139674080922,0;288.2507802452884,0;288.25078024528807,0;288.2507802452878,0;288.2507802452878,0;288.2507802452875,0;288.25078024528716,0;288.25078024528716,0;288.2507802452868,0;288.25078024528653,0;288.25078024528625,0;288.2507802452859,0;288.25078024528557,0;288.2507802452853,0;288.2507802452853,0;268.13967408092515,0;268.13967408092515,0;268.1396740809248,0;268.1396740809245,0;268.1396740809245,0;268.13967408092424,0;268.1396740809239,0;268.1396740809239,0;268.13967408092356,0;268.13967408092327,0;268.139674080923,0;268.13967408092265,0;268.1396740809223,0;268.139674080922,0;268.139674080922,0;312.139674080922,0;356.139674080922,0;400.139674080922,0;444.139674080922,0;488.139674080922,0;488.139674080922,0;444.139674080922,0;400.139674080922,0;356.139674080922,0;312.139674080922,0;299.5841432591082,0;299.5841432591079,0;299.5841432591076,0;299.5841432591076,0;299.58414325910724,0;299.58414325910695,0;299.58414325910667,0;299.5841432591063,0;299.584143259106,0;299.5841432591057,0;299.5841432591057,0;343.5841432591057,0;387.5841432591057,0;431.5841432591057,0;475.5841432591057,0;519.5841432591058,0;562.9174172314667,0;562.9174172314667,0;606.9174172314667,0;597.2285144916832,0;597.2285144916832,0;553.2285144916832,0;509.22851449168326,0;465.22851449168326,0;421.22851449168326,0;377.22851449168326,0;372.0655642019181,0;372.0655642019175,0;372.06556420191686,0;372.0655642019163,0;372.06556420191566,0;372.06556420191504,0;372.06556420191447,0;372.06556420191447,0;416.06556420191447,0;445.0440351702793,0;445.0440351702793,0;401.0440351702793,0;357.0440351702793,0;401.0440351702793,0;445.0440351702793,0;489.0440351702793,0;491.1882971936548,0;491.18829719365544,0;491.18829719365544,0;521.4771732209981,0;521.4771732209981,0;521.4771732209987,0;521.4771732209987,0;521.4771732209992,0;521.4771732209992,0;477.4771732209993,0;493.3216245908895,0;493.3216245908895,0;537.3216245908895,0;581.3216245908895,0;625.3216245908895,0;669.3216245908895,0;713.3216245908895,0;757.3216245908895,0;713.3216245908895,0;669.3216245908895,0;625.3216245908895,0;581.3216245908895,0;556.8084840512994,0;556.8084840512994,0;600.8084840512994,0;644.8084840512994,0;688.8084840512994,0;732.8084840512993,0;738.49437213227,0;738.49437213227,0;694.49437213227,0;694.49437213227,0;650.49437213227,0;606.49437213227,0;562.49437213227,0;518.49437213227,0;474.49437213227,0;430.49437213227,0;386.49437213227,0;342.49437213227,0;298.49437213227,0;254.49437213226997,0;210.49437213226997,0;166.49437213226997,0;122.49437213226997,0;78.49437213226997,0;34.49437213226997,0;0,0;0,0;44,0;72.98951176682822,0;72.98951176682822,0;28.98951176682822,0;0,0;0,0;44,0;88,0;132,0;88,0;70.61805585282556,0;70.61805585282517,0;70.61805585282517,0;53.516671153467854,0;53.516671153467854,0;60.903452611721434,0;60.903452611721434,0;60.90345261172175,0;60.90345261172175,0;104.90345261172175,0;148.90345261172175,0;192.90345261172175,0;236.90345261172175,0;280.9034526117217,0;324.9034526117217,0;362.3325312549745,0;362.3325312549745,0;406.3325312549745,0;450.3325312549745,0;494.3325312549745,0;538.3325312549746,0;582.3325312549746,0;626.3325312549746,0;670.3325312549746,0;714.3325312549746,0;714.3325312549746,0;670.3325312549746,0;626.3325312549746,0;582.3325312549746,0;538.3325312549746,0;494.3325312549745,0;450.3325312549745,0;406.3325312549745,0;362.3325312549745,0;359.5400314007174,0;359.5400314007174,0;403.5400314007174,0;447.5400314007174,0;460.4729925740143,0;460.4729925740143,0;460.4729925740137,0;460.4729925740137,0;460.47299257401306,0;460.47299257401306,0;460.47299257401244,0;460.47299257401244,0;460.4729925740118,0;460.4729925740118,0;504.4729925740118,0;548.4729925740119,0;592.4729925740119,0;636.4729925740119,0;636.4729925740119,0;592.4729925740119,0;548.4729925740119,0;504.4729925740118,0;467.7841343549621,0;467.7841343549621,0;467.78413435496145,0;467.78413435496145,0;467.7841343549608,0;467.7841343549608,0;467.7841343549602,0;467.7841343549602,0;467.7841343549596,0;467.7841343549596,0;511.7841343549596,0;555.7841343549596,0;599.7841343549596,0;643.7841343549596,0;643.7841343549596,0;687.7841343549596,0;731.7841343549596,0;775.7841343549596,0;819.7841343549596,0;863.7841343549596,0;874.450771341141,0;874.450771341141,0;918.450771341141,0;962.450771341141,0;1006.450771341141,0;1012,0;1012,0;968,0;938.7465322833898,0;938.7465322833898,0;894.7465322833898,0;877.9430391089145,0;877.9430391089145,0;921.9430391089145,0;965.9430391089145,0;1009.9430391089145,0;1012,0;1012,0;968,0;924,0;924,0;880,0;876.3827466588923,0;876.3827466588923,0;842.2777412906826,0;842.2777412906831,0;842.2777412906831,0;842.2777412906837,0;842.2777412906844,0;842.2777412906844,0;798.2777412906844,0;754.2777412906844,0;710.2777412906844,0;666.2777412906844,0;687.833189755919,0;687.8331897559195,0;687.8331897559195,0;687.8331897559201,0;687.8331897559201,0;687.8331897559208,0;687.8331897559208,0;643.8331897559208,0;599.8331897559208,0;555.8331897559208,0;511.8331897559208,0;467.8331897559208,0;423.8331897559208,0;379.8331897559208,0;335.8331897559208,0;291.8331897559208,0;247.83318975592078,0;203.83318975592078,0;159.83318975592078,0;115.83318975592078,0;71.83318975592078,0;27.833189755920785,0;0,0;0,0;44,0;88,0;132,0;176,0;220,0;264,0;308,0;352,0;396,0;440,0;484,0;528,0;572,0;616,0;660,0;704,0;704,0;748,0;792,0;822.3047505765285,0;822.3047505765285,0;822.3047505765292,0;822.3047505765292,0;822.3047505765297,0;822.3047505765297,0;822.3047505765303,0;822.3047505765303,0;822.304750576531,0;822.304750576531,0;778.304750576531,0;734.304750576531,0;690.304750576531,0;646.304750576531,0;602.304750576531,0;558.304750576531,0;514.304750576531,0;470.304750576531,0;445.1936889328971,0;445.1936889328971,0;445.1936889328977,0;445.1936889328977,0;445.19368893289834,0;445.19368893289834,0;489.19368893289834,0;533.1936889328983,0;577.1936889328983,0;621.1936889328983,0;665.1936889328983,0;709.1936889328983,0;753.1936889328983,0;753.1936889328983,0;797.1936889328983,0;811.1425707585151,0;811.1425707585163,0;811.1425707585163,0;811.1425707585174,0;811.1425707585187,0;811.1425707585187,0;811.1425707585198,0;855.1425707585198,0;899.1425707585198,0;899.1425707585198,0;891.8998760903671,0;891.8998760903677,0;891.8998760903677,0;891.8998760903683,0;891.8998760903683,0;891.8998760903689,0;891.8998760903689,0;847.8998760903689,0;803.8998760903689,0;759.8998760903689,0;715.8998760903689,0;671.8998760903689,0;627.8998760903689,0;583.8998760903689,0;539.8998760903689,0;495.89987609036893,0;451.89987609036893,0;407.89987609036893,0;363.89987609036893,0;319.89987609036893,0;319.89987609036893,0;275.89987609036893,0;231.89987609036893,0;187.89987609036893,0;143.89987609036893,0;99.89987609036893,0;55.899876090368934,0;11.899876090368934,0;0,0;0,0;44,0;88,0;132,0;176,0;220,0;221.8465008061404,0;221.8465008061404,0;187.8998554688639,0;187.8998554688639,0;187.89985546886348,0;187.89985546886348,0;231.89985546886348,0;265.1164014857389,0;265.1164014857389,0;265.1164014857392,0;265.1164014857392,0;309.1164014857392,0;353.1164014857392,0;397.1164014857392,0;441.1164014857392,0;485.1164014857392,0;529.1164014857392,0;573.1164014857392,0;617.1164014857392,0;661.1164014857392,0;705.1164014857392,0;749.1164014857392,0;793.1164014857392,0;837.1164014857392,0;881.1164014857392,0;925.1164014857392,0;925.1164014857392,0;881.1164014857392,0;837.1164014857392,0;793.1164014857392,0;749.1164014857392,0;705.1164014857392,0;661.1164014857392,0;617.1164014857392,0;573.1164014857392,0;529.1164014857392,0;485.1164014857392,0;441.1164014857392,0;422.8064001085635,0;422.8064001085635,0;422.80640010856285,0;422.80640010856285,0;466.80640010856285,0;510.80640010856285,0;554.8064001085629,0;598.8064001085629,0;642.8064001085629,0;686.8064001085629,0;730.8064001085629,0;774.8064001085629,0;818.8064001085629,0;862.8064001085629,0;906.8064001085629,0;950.8064001085629,0;994.8064001085629,0;1012,0;1012,0;968,0;950.3636848446739,0;950.3636848446739,0;950.3636848446748,0;950.3636848446748,0;950.3636848446757,0;950.3636848446757,0"/>
+	</rect></svg>
